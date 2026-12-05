@@ -2,7 +2,12 @@
 import Layout from './Layout.astro';
 const {frontmatter}=Astro.props;
 ---
-<Layout title={frontmatter.title+' | Hesla krok za krokem'}><article><a href="/">← Všechny návody</a><h1>{frontmatter.title}</h1><p><small>{frontmatter.verified ? 'Ověřeno podle dokumentace: '+frontmatter.verified : 'Pracovní návrh – dosud neověřeno.'}</small></p><slot/></article></Layout>
+<Layout title={frontmatter.title+' | Hesla krok za krokem'}><article><a href="/">← Všechny návody</a><h1>{frontmatter.title}</h1><p><small>{frontmatter.verified ? 'Ověřeno podle dokumentace: '+frontmatter.verified : 'Pracovní návrh – dosud neověřeno.'}</small></p><slot/></article>
+<dialog id="guide-lightbox" aria-label="Zvětšený snímek">
+  <button type="button" class="lightbox-close" autofocus aria-label="Zavřít obrázek">Zavřít ×</button>
+  <img alt="" />
+</dialog>
+</Layout>
 <style is:global>
 article h1{margin-top:16px;font-size:clamp(1.8rem,4vw,2.5rem)}
 article{counter-reset:guide-step}
@@ -19,7 +24,45 @@ article .guide-screenshot{margin:24px 0}
 article .guide-screenshot a{display:block;border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:zoom-in}
 article .guide-screenshot img{display:block;width:100%;height:auto}
 article .guide-screenshot figcaption{font-size:.85rem;color:var(--muted);text-align:center;margin-top:8px}
+#guide-lightbox{box-sizing:border-box;max-width:96vw;max-height:96dvh;width:max-content;padding:12px;border:0;border-radius:12px;background:white;color:#172b45;overflow:auto}
+#guide-lightbox::backdrop{background:rgba(0,0,0,.82)}
+#guide-lightbox[open]{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+#guide-lightbox img{display:block;max-width:calc(96vw - 24px);max-height:calc(96dvh - 84px);width:auto;height:auto;object-fit:contain}
+#guide-lightbox .lightbox-close{font:inherit;font-weight:600;cursor:pointer;background:var(--blue);color:white;border:0;border-radius:8px;padding:10px 16px;min-height:44px}
+#guide-lightbox .lightbox-close:focus-visible{outline:3px solid #172b45;outline-offset:2px}
+html:has(#guide-lightbox[open]){overflow:hidden}
 </style>
 <script>
   document.querySelectorAll('article h2').forEach(heading=>{const match=heading.textContent?.match(/^(\d+)\.\s+/);if(match){heading.setAttribute('data-step',match[1]);heading.textContent=heading.textContent.slice(match[0].length);heading.setAttribute('aria-label',`Krok ${match[1]}: ${heading.textContent}`);}});
+  const dialog = document.querySelector<HTMLDialogElement>('#guide-lightbox');
+  const enlarged = dialog?.querySelector<HTMLImageElement>('img');
+  const closeButton = dialog?.querySelector<HTMLButtonElement>('button');
+  if (dialog && enlarged && closeButton && typeof dialog.showModal === 'function') {
+    let trigger: HTMLAnchorElement | null = null;
+    document.querySelectorAll<HTMLAnchorElement>('article .guide-screenshot a').forEach(link => {
+      const thumbnail = link.querySelector('img');
+      if (!thumbnail) return;
+      link.setAttribute('aria-label', 'Zvětšit snímek: ' + thumbnail.alt);
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+        event.preventDefault();
+        trigger = link;
+        enlarged.src = link.href;
+        enlarged.alt = thumbnail.alt;
+        dialog.showModal();
+      });
+    });
+    closeButton.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      if (event.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    });
+    dialog.addEventListener('close', () => {
+      enlarged.removeAttribute('src');
+      trigger?.focus({preventScroll:true});
+      trigger = null;
+    });
+  }
 </script>
