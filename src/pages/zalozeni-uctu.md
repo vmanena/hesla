@@ -1,13 +1,46 @@
 ---
 layout: ../layouts/Guide.astro
-title: "Založení účtu"
+title: "Založení účtu v Bitwardenu"
+verified: "5. 12. 2026"
 ---
+Pro běžné ukládání a vyplňování hesel vám stačí bezplatný účet.
 
-1. Otevřete [evropský webový trezor](https://vault.bitwarden.eu/).
-2. Zvolte vytvoření účtu a postupujte podle pokynů.
-3. Vytvořte dlouhé, jedinečné hlavní heslo, které nikde jinde nepoužíváte. Bezpečně si uchovejte jeho záložní kopii mimo trezor.
-4. Dokončete ověření účtu podle pokynů.
+## 1. Otevřete registrační stránku
 
-Na všech zařízeních vybírejte stejný region serveru.
+<a class="action-link" href="https://vault.bitwarden.eu/" target="_blank" rel="noopener noreferrer">Otevřít Bitwarden (EU) ↗</a>
 
-[Pokračovat instalací na počítači](/pocitac/)
+Na oficiálním webu zvolte vytvoření účtu, zadejte svou e-mailovou adresu a zkontrolujte, že je vybraný server **bitwarden.eu**. Poté pokračujte.
+
+> **Důležité:** Na všech zařízeních budete muset používat stejný server. Účty na evropském a americkém serveru jsou oddělené.
+
+## 2. Ověřte svůj e-mail
+
+Otevřete zprávu od Bitwardenu a klikněte na odkaz pro ověření e-mailové adresy. Pokud zpráva nepřišla, zkontrolujte také nevyžádanou poštu.
+
+## 3. Vytvořte hlavní heslo
+
+Hlavní heslo chrání celý váš trezor. Musí být jedinečné, dlouhé a dobře zapamatovatelné. Bitwarden vyžaduje nejméně 12 znaků; doporučujeme raději heslovou frázi z pěti nebo více náhodně vybraných slov.
+
+- Nepoužívejte heslo, které už máte jinde.
+- Nepoužívejte známé citáty ani osobní údaje.
+- Záložní kopii hlavního hesla si uložte na bezpečné místo mimo trezor, například na papír do uzamčené zásuvky.
+
+> **Pozor:** Bitwarden vaše hlavní heslo nezná a nemůže vám ho obnovit. Bez něj můžete přijít o přístup k uloženým heslům.
+
+## 4. Dokončete registraci
+
+Potvrďte vytvoření účtu a přihlaste se do webového trezoru. Pokud se prohlížeč nabídne uložit hlavní heslo, odmítněte.
+
+## Co dál?
+
+Vyberte zařízení, na kterém chcete Bitwarden používat.
+
+<a class="action-link" href="/pocitac/">Pokračovat na počítači →</a>
+
+<a class="action-link secondary" href="/telefon/">Pokračovat na telefonu →</a>
+
+### Zdroje
+
+- [Založení účtu – oficiální dokumentace](https://bitwarden.com/help/create-bitwarden-account/)
+- [Výběr serveru](https://bitwarden.com/help/choose-my-server/)
+- [Hlavní heslo](https://bitwarden.com/help/master-password/)
