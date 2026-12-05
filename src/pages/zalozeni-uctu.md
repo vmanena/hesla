@@ -11,6 +11,13 @@ Pro běžné ukládání a vyplňování hesel vám stačí bezplatný účet.
 
 Na registrační stránce zadejte svou e-mailovou adresu a zkontrolujte, že je vybraný server **bitwarden.eu**. Poté pokračujte.
 
+<figure class="guide-screenshot">
+  <a href="/screenshots/zalozeni-uctu/01-registrace.png" target="_blank" rel="noopener noreferrer" aria-label="Zvětšit snímek registračního formuláře (nová karta)">
+    <img src="/screenshots/zalozeni-uctu/01-registrace.png" alt="Registrační formulář Bitwardenu" width="1440" height="900" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Registrační formulář Bitwardenu. Kliknutím snímek zvětšíte.</figcaption>
+</figure>
+
 > **Důležité:** Na všech zařízeních budete muset používat stejný server. Účty na evropském a americkém serveru jsou oddělené.
 
 ## 2. Ověřte svůj e-mail
