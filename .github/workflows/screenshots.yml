@@ -32,11 +32,21 @@ jobs:
           mkdir -p public/screenshots/zalozeni-uctu
           cp screenshots-output/registrace.png public/screenshots/zalozeni-uctu/01-registrace.png
       - name: Create review pull request
-        uses: peter-evans/create-pull-request@v7
-        with:
-          branch: automation/screenshots
-          add-paths: public/screenshots/zalozeni-uctu/01-registrace.png
-          commit-message: Aktualizovat snímek registrace
-          title: Aktualizace snímku registrace Bitwardenu
-          body: Automaticky pořízený snímek. Před sloučením zkontrolujte jazyk, obsah a vzhled.
-          delete-branch: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          branch="automation/screenshots-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- public/screenshots/zalozeni-uctu/01-registrace.png
+          if git diff --cached --quiet; then
+            echo "Screenshot unchanged."
+            exit 0
+          fi
+          git switch -c "$branch"
+          git commit -m "Aktualizovat snímek registrace"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Aktualizace snímku registrace Bitwardenu" \
+            --body "Automaticky pořízený snímek. Před sloučením zkontrolujte jazyk, obsah a vzhled."
