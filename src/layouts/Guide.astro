@@ -15,6 +15,10 @@ article .action-link{display:inline-block;background:var(--blue);color:white;pad
 article .action-link:hover{background:#194781}
 article .action-link.secondary{background:white;color:var(--blue);border:1px solid var(--blue)}
 article .action-link.secondary:hover{background:#edf4fc}
+article .guide-screenshot{margin:24px 0}
+article .guide-screenshot a{display:block;border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:zoom-in}
+article .guide-screenshot img{display:block;width:100%;height:auto}
+article .guide-screenshot figcaption{font-size:.85rem;color:var(--muted);text-align:center;margin-top:8px}
 </style>
 <script>
   document.querySelectorAll('article h2').forEach(heading=>{const match=heading.textContent?.match(/^(\d+)\.\s+/);if(match){heading.setAttribute('data-step',match[1]);heading.textContent=heading.textContent.slice(match[0].length);heading.setAttribute('aria-label',`Krok ${match[1]}: ${heading.textContent}`);}});
