@@ -1,0 +1,5 @@
+---
+import Layout from '../layouts/Layout.astro';
+const guides=[['zalozeni-uctu','Bitwarden ještě nemám','Založení účtu a hlavní heslo.'],['pocitac','Bitwarden na počítači','Instalace rozšíření prohlížeče.'],['telefon','Bitwarden v telefonu','Instalace a automatické vyplňování.'],['prvni-kroky','První kroky','Uložení a vyplnění hesla.'],['zabezpeceni','Zabezpečení účtu','Dvoufaktorové ověřování a obnova přístupu.']];
+---
+<Layout><h1>Hesla krok za krokem</h1><p>Začněte bezpečně spravovat svá hesla pomocí Bitwardenu. Vyberte si, s čím potřebujete pomoci.</p><p><strong>Pracovní prototyp:</strong> návody zatím čekají na ověření.</p><div class="cards">{guides.map(([url,title,desc])=><a class="tile" href={'/'+url+'/'}><strong>{title}</strong><span>{desc}</span></a>)}</div></Layout>
