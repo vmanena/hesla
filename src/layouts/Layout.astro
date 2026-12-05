@@ -1,0 +1,7 @@
+---
+const {title='Hesla krok za krokem'}=Astro.props;
+---
+<html lang="cs"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>{title}</title></head><body><header><a href="/">Hesla krok za krokem</a><a href="https://manena.info/">manena.info</a></header><main><slot/></main><footer>Nezávislý vzdělávací projekt Václava Maněny. Nejde o oficiální web Bitwardenu. Bitwarden® je ochranná známka společnosti Bitwarden, Inc. <a href="https://github.com/vmanena/hesla">Zdrojový kód</a></footer></body></html>
+<style is:global>
+*{box-sizing:border-box}body{margin:0;font:1.08rem/1.65 system-ui,sans-serif;color:#202936;background:#f7f8fa}header,main,footer{max-width:900px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid #dce1e8}header a{font-weight:700}a{color:#174c91}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15}h2{line-height:1.3}footer{font-size:.9rem;color:#495564;border-top:1px solid #dce1e8}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.tile{display:block;background:white;border:1px solid #dce1e8;border-radius:12px;padding:20px;text-decoration:none}.tile:hover,.tile:focus-visible{border-color:#174c91}.tile strong{display:block;font-size:1.2rem}.tile span{color:#495564}article{max-width:720px}article li{margin-bottom:12px}a:focus-visible{outline:3px solid #174c91;outline-offset:4px}
+</style>
