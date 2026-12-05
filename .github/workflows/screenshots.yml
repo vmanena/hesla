@@ -1,0 +1,28 @@
+name: Generování snímků obrazovky
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  registration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Playwright separately from website
+        run: |
+          mkdir -p "$RUNNER_TEMP/screenshot-tools"
+          npm install --prefix "$RUNNER_TEMP/screenshot-tools" playwright@1.58.2
+          cp scripts/screenshots/registration.mjs "$RUNNER_TEMP/screenshot-tools/"
+          "$RUNNER_TEMP/screenshot-tools/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Capture registration
+        run: node "$RUNNER_TEMP/screenshot-tools/registration.mjs"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bitwarden-registrace
+          path: screenshots-output/
+          if-no-files-found: error
+          retention-days: 14
