@@ -2,7 +2,8 @@ name: Generování snímků obrazovky
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
+  pull-requests: write
 jobs:
   registration:
     runs-on: ubuntu-24.04
@@ -26,3 +27,16 @@ jobs:
           path: screenshots-output/
           if-no-files-found: error
           retention-days: 14
+      - name: Prepare screenshot for review
+        run: |
+          mkdir -p public/screenshots/zalozeni-uctu
+          cp screenshots-output/registrace.png public/screenshots/zalozeni-uctu/01-registrace.png
+      - name: Create review pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/screenshots
+          add-paths: public/screenshots/zalozeni-uctu/01-registrace.png
+          commit-message: Aktualizovat snímek registrace
+          title: Aktualizace snímku registrace Bitwardenu
+          body: Automaticky pořízený snímek. Před sloučením zkontrolujte jazyk, obsah a vzhled.
+          delete-branch: true
