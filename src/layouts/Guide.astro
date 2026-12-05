@@ -1,0 +1,5 @@
+---
+import Layout from './Layout.astro';
+const {frontmatter}=Astro.props;
+---
+<Layout title={frontmatter.title+' | Hesla krok za krokem'}><article><a href="/">← Všechny návody</a><h1>{frontmatter.title}</h1><p><small>Pracovní návrh – dosud neověřeno.</small></p><slot/></article></Layout>
