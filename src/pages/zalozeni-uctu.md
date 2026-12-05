@@ -7,9 +7,9 @@ Pro běžné ukládání a vyplňování hesel vám stačí bezplatný účet.
 
 ## 1. Otevřete registrační stránku
 
-<a class="action-link" href="https://vault.bitwarden.eu/" target="_blank" rel="noopener noreferrer">Otevřít Bitwarden (EU) ↗</a>
+<a class="action-link" href="https://vault.bitwarden.eu/#/signup" target="_blank" rel="noopener noreferrer">Založit účet v Bitwardenu (EU) ↗</a>
 
-Na oficiálním webu zvolte vytvoření účtu, zadejte svou e-mailovou adresu a zkontrolujte, že je vybraný server **bitwarden.eu**. Poté pokračujte.
+Na registrační stránce zadejte svou e-mailovou adresu a zkontrolujte, že je vybraný server **bitwarden.eu**. Poté pokračujte.
 
 > **Důležité:** Na všech zařízeních budete muset používat stejný server. Účty na evropském a americkém serveru jsou oddělené.
 
