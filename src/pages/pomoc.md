@@ -57,4 +57,5 @@ Pokud automatické vyplňování nefunguje ani po odemknutí trezoru, ověřte, 
 
 [Výběr serveru – oficiální dokumentace](https://bitwarden.com/help/choose-my-server/)
 
-- [Oficiální nápověda Bitwardenu](https://bitwarden.com/help/)
+[Oficiální nápověda Bitwardenu](https://bitwarden.com/help/)
+
