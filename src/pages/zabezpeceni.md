@@ -7,7 +7,15 @@ Dvoufázové přihlašování chrání váš účet dalším ověřovacím kroke
 
 ## Dvoufázové ověření pomocí mobilní aplikace
 
-### 1. Otevřete nastavení zabezpečení účtu
+### 1. Připravte si mobilní ověřovací aplikaci
+
+Pokud již používáte mobilní ověřovací aplikaci, můžete ji použít i pro Bitwarden. Pokud žádnou nemáte, nainstalujte si do telefonu například jednu z následujících aplikací. Obě jsou zdarma a dostupné pro Android i iOS.
+
+**Google Authenticator** – [Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2) · [App Store](https://apps.apple.com/cz/app/google-authenticator/id388497605)
+
+**Bitwarden Authenticator** – [Oficiální stránka s odkazy ke stažení pro Android a iOS](https://bitwarden.com/products/authenticator/)
+
+### 2. Otevřete nastavení zabezpečení účtu
 
 Otevřete webový trezor Bitwardenu a přihlaste se. Pokud jste si účet založili podle našeho návodu, použijte evropský server.
 
@@ -20,7 +28,7 @@ V levé nabídce klikněte na **Nastavení → Zabezpečení**. V horní části
   <figcaption>Nastavení dvoufázového přihlašování.</figcaption>
 </figure>
 
-### 2. Aktivujte ověřování pomocí mobilní aplikace
+### 3. Aktivujte ověřování pomocí mobilní aplikace
 
 V části **Poskytovatelé** najděte položku **Ověřovací aplikace** a klikněte na **Spravovat**. Zelená fajfka označuje již aktivní metodu.
 
@@ -36,7 +44,7 @@ Zadejte hlavní heslo ke svému trezoru a klikněte na **Pokračovat**.
   <figcaption>Potvrzení totožnosti hlavním heslem.</figcaption>
 </figure>
 
-Pokud ještě nemáte ověřovací aplikaci, nainstalujte si ji do telefonu. Můžete využít například Bitwarden Authenticator, Aegis nebo 2FAS. Bitwarden zobrazí QR kód a tajný klíč.
+Bitwarden zobrazí QR kód a tajný klíč.
 
 <figure class="guide-screenshot">
   <a href="/screenshots/zabezpeceni/04-qr-kod.png" target="_blank" rel="noopener noreferrer"><img src="/screenshots/zabezpeceni/04-qr-kod.png" alt="Nastavení ověřovací aplikace. QR kód a klíč jsou pouze ilustrační." width="544" height="663" loading="lazy" decoding="async" /></a>
@@ -52,7 +60,7 @@ V mobilní ověřovací aplikaci vyberte možnost přidání účtu a namířte 
 
 Šestimístný kód z mobilní aplikace zadejte do pole **Ověřovací kód** a klikněte na **Zapnout**.
 
-### 3. Bezpečně si uložte obnovovací kód
+### 4. Bezpečně si uložte obnovovací kód
 
 Na stránce **Dvoufázové přihlášení** klikněte na tlačítko **Zobrazit kód pro obnovení**.
 
@@ -65,7 +73,7 @@ Kód si vytiskněte nebo opište a uložte na bezpečné místo mimo trezor. Pom
 
 > Obnovovací kód ani tajný klíč nikomu nesdělujte. Neukládejte obnovovací kód pouze do trezoru, ke kterému byste mohli ztratit přístup.
 
-### 4. Vyzkoušejte přihlášení
+### 5. Vyzkoušejte přihlášení
 
 V anonymním okně prohlížeče otevřete webový trezor a přihlaste se. Pokud Bitwarden požádá o ověřovací kód, opište aktuální kód z mobilní aplikace. Původní přihlášenou relaci zatím ponechte otevřenou.
 
