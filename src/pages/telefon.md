@@ -3,8 +3,8 @@ layout: ../layouts/Guide.astro
 title: "Bitwarden v telefonu"
 ---
 
-1. Na [oficiální stránce ke stažení](https://bitwarden.com/download/) vyberte aplikaci pro Android nebo iPhone.
-2. Nainstalujte aplikaci a přihlaste se se správným regionem účtu.
-3. V nastavení telefonu povolte Bitwarden jako poskytovatele automatického vyplňování hesel.
+Podrobný český návod připravujeme. Zatím můžete využít oficiální dokumentaci Bitwardenu v angličtině.
 
-[Oficiální nápověda](https://bitwarden.com/help/)
+- [Bitwarden pro Android – automatické vyplňování hesel](https://bitwarden.com/help/auto-fill-android/)
+- [Bitwarden pro iOS – automatické vyplňování hesel](https://bitwarden.com/help/auto-fill-ios/)
+- [První kroky s mobilní aplikací (Android a iOS)](https://bitwarden.com/help/getting-started-mobile/)
