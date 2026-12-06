@@ -21,6 +21,15 @@ V rozšíření prohlížeče najdete volbu serveru ve spodní části přihlaš
   <figcaption>Volba serveru v rozšíření Bitwardenu. Kliknutím snímek zvětšíte.</figcaption>
 </figure>
 
+Pokud se přihlašujete přímo do webového trezoru Bitwardenu, můžete server přepnout ve spodní části přihlašovací stránky u textu **Přistupujete na**.
+
+<figure class="guide-screenshot">
+  <a href="/screenshots/pomoc/01-webovy-server.png" target="_blank" rel="noopener noreferrer" aria-label="Zvětšit snímek">
+    <img src="/screenshots/pomoc/01-webovy-server.png" alt="Přihlášení do webového trezoru se zvýrazněnou volbou serveru." width="505" height="840" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Volba serveru ve webovém trezoru. Kliknutím snímek zvětšíte.</figcaption>
+</figure>
+
 Můžete se také zkusit přihlásit přímo do webového trezoru na serveru, kde jste si účet založili.
 
 <a class="action-link" href="https://vault.bitwarden.eu/" target="_blank" rel="noopener noreferrer">Otevřít evropský trezor ↗</a>
