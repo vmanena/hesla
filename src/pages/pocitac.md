@@ -78,7 +78,7 @@ Zadejte e-mailovou adresu svého účtu a klikněte na **Pokračovat**.
   <figcaption>Přihlašovací formulář se zvýrazněnou volbou evropského serveru. Kliknutím snímek zvětšíte.</figcaption>
 </figure>
 
-Zadejte hlavní heslo, které jste vytvořili při zakládání účtu, a klikněte na **Přihlásit se**.
+Zadejte hlavní heslo, které jste vytvořili při zakládání účtu, a klikněte na **Pokračovat**.
 
 <figure class="guide-screenshot">
   <a href="/screenshots/pocitac/07-hlavni-heslo.png" target="_blank" rel="noopener noreferrer" aria-label="Zvětšit snímek">
