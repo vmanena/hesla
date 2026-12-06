@@ -39,7 +39,7 @@ Pokud se přihlašujete přímo do webového trezoru Bitwardenu, můžete server
 
 Můžete se také zkusit přihlásit přímo do webového trezoru na serveru, kde jste si účet založili.
 
-<a class="action-link" href="https://vault.bitwarden.eu/" target="_blank" rel="noopener noreferrer">Otevřít evropský trezor ↗</a>
+<a class="action-link" href="https://vault.bitwarden.eu/" target="_blank" rel="noopener noreferrer">Otevřít evropský trezor</a>
 
 Pokud problém přetrvává, zkontrolujte e-mailovou adresu, rozložení klávesnice a klávesu Caps Lock.
 
