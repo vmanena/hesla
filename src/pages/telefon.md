@@ -3,7 +3,11 @@ layout: ../layouts/Guide.astro
 title: "Bitwarden v telefonu"
 ---
 
-Bitwarden můžete používat také v telefonu. Pokud už máte účet, nemusíte zakládat nový. Po přihlášení budete mít přístup i k heslům uloženým na počítači.
+Bitwarden se vyplatí mít i v telefonu. Hesla se automaticky synchronizují mezi vašimi zařízeními, takže je máte stále po ruce. Mobilní aplikace vám navíc usnadní automatické vyplňování hesel v aplikacích i na webových stránkách.
+
+Trezor můžete pohodlně odemykat také pomocí biometrie, například otiskem prstu nebo rozpoznáním obličeje, pokud to vaše zařízení podporuje.
+
+Pokud už máte účet v Bitwardenu, nemusíte zakládat nový. Stačí se přihlásit ke stejnému účtu jako na počítači.
 
 ## 1. Nainstalujte si Bitwarden
 
