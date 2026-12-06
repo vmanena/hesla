@@ -10,7 +10,14 @@ title: "První kroky"
 > Pokud je ikona šedá nebo je na ní malý zámeček, podívejte se do sekce [Potřebuji poradit](/pomoc/#automaticke-vyplnovani).
 
 
-## Vytvoření nového účtu na webu
+Vyberte, co se chcete naučit:
+
+<nav aria-label="Přehled návodu">
+  <a href="#vytvoreni-noveho-uctu-na-webu" style="display:flex;align-items:flex-start;gap:8px;margin:8px 0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="m6 9 6 6 6-6"/></svg><span>Vytvoření nového účtu na webu</span></a>
+  <a href="#prihlaseni-pomoci-ulozeneho-hesla" style="display:flex;align-items:flex-start;gap:8px;margin:8px 0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="m6 9 6 6 6-6"/></svg><span>Přihlášení pomocí uloženého hesla</span></a>
+</nav>
+
+<h2 id="vytvoreni-noveho-uctu-na-webu">Vytvoření nového účtu na webu</h2>
 
 Na příkladu registrace v e-shopu Datart si ukážeme, jak vytvořit heslo a uložit přihlašovací údaje. Na snímcích jsou fiktivní registrační údaje.
 
@@ -42,7 +49,7 @@ Bitwarden si zapamatuje přihlašovací údaje za vás. Vygenerované heslo si n
 
 U ikony Bitwardenu <img src="/screenshots/prvni-kroky/04-pocet-polozek.png" alt="Bitwarden s číslem 1" width="26" height="26" style="display:inline-block;vertical-align:middle;width:26px;height:26px" /> v liště prohlížeče se zobrazí číslo 1. Znamená to, že máte v trezoru uložené jedny přihlašovací údaje pro právě otevřený web. Pokud máte na stejném webu více účtů, může být číslo vyšší.
 
-## Přihlášení pomocí uloženého hesla
+<h2 id="prihlaseni-pomoci-ulozeneho-hesla">Přihlášení pomocí uloženého hesla</h2>
 
 **Otevřete web, na kterém se chcete přihlásit.** Číslo 1 u ikony Bitwardenu v liště prohlížeče znamená, že pro tento web máte v trezoru uložené jedny přihlašovací údaje.
 
