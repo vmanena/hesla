@@ -2,7 +2,7 @@
 import Layout from './Layout.astro';
 const {frontmatter}=Astro.props;
 ---
-<Layout title={frontmatter.title+' | Hesla krok za krokem'}><article><a href="/">← Všechny návody</a><h1>{frontmatter.title}</h1><p><small>{frontmatter.verified ? 'Ověřeno podle dokumentace: '+frontmatter.verified : 'Pracovní návrh – dosud neověřeno.'}</small></p><slot/></article>
+<Layout title={frontmatter.title+' | Hesla krok za krokem'}><article><a href="/">← Všechny návody</a><h1>{frontmatter.title}</h1>{frontmatter.verified && <p><small>Ověřeno podle dokumentace: {frontmatter.verified}</small></p>}<slot/></article>
 <dialog id="guide-lightbox" aria-label="Zvětšený snímek">
   <button type="button" class="lightbox-close" autofocus aria-label="Zavřít obrázek">Zavřít ×</button>
   <img alt="" />
