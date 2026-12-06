@@ -120,6 +120,8 @@ Pokud máte zapnuté vícefázové ověřování pomocí ověřovací aplikace, 
 
 <a class="action-link" href="/telefon/">Bitwarden v telefonu →</a>
 
+<a class="action-link" href="/zabezpeceni/">Zabezpečení účtu →</a>
+
 ### Zdroje
 
 [Rozšíření Bitwarden – oficiální dokumentace](https://bitwarden.com/help/getting-started-browserext/)
