@@ -102,7 +102,7 @@ Vyberte zařízení, na kterém chcete Bitwarden používat.
 
 <a class="action-link" href="/pocitac/">Pokračovat na počítači →</a>
 
-<a class="action-link secondary" href="/telefon/">Pokračovat na telefonu →</a>
+<a class="action-link" href="/telefon/">Pokračovat na telefonu →</a>
 
 ### Zdroje
 
