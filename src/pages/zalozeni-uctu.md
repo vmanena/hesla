@@ -106,6 +106,7 @@ Vyberte zařízení, na kterém chcete Bitwarden používat.
 
 ### Zdroje
 
-- [Založení účtu – oficiální dokumentace](https://bitwarden.com/help/create-bitwarden-account/)
+[Založení účtu – oficiální dokumentace](https://bitwarden.com/help/create-bitwarden-account/)
+
 - [Výběr serveru](https://bitwarden.com/help/choose-my-server/)
 - [Hlavní heslo](https://bitwarden.com/help/master-password/)
