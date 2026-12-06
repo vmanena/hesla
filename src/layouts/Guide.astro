@@ -35,12 +35,14 @@ article .guide-screenshot figcaption{font-size:.85rem;color:var(--muted);text-al
 #guide-lightbox .lightbox-close:focus-visible{outline:3px solid white;outline-offset:3px}
 html:has(#guide-lightbox[open]){overflow:hidden}
 article h3.guide-sources{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+article h3[data-step]{display:flex;align-items:center;gap:10px;color:var(--blue);margin-top:28px;font-size:1.2rem}
+article h3[data-step]::before{content:attr(data-step);display:grid;place-items:center;flex:0 0 30px;height:30px;border-radius:50%;background:var(--blue);color:white;font-size:1rem;font-weight:700}
 </style>
 <script>
   document.querySelectorAll('article h3').forEach(heading => {
     if (['Zdroje', 'Další informace'].includes(heading.textContent?.trim() ?? '')) heading.classList.add('guide-sources');
   });
-  document.querySelectorAll('article h2').forEach(heading=>{const match=heading.textContent?.match(/^(\d+)\.\s+/);if(match){heading.setAttribute('data-step',match[1]);heading.textContent=heading.textContent.slice(match[0].length);heading.setAttribute('aria-label',`Krok ${match[1]}: ${heading.textContent}`);}});
+  document.querySelectorAll('article h2, article h3').forEach(heading=>{const match=heading.textContent?.match(/^(\d+)\.\s+/);if(match){heading.setAttribute('data-step',match[1]);heading.textContent=heading.textContent.slice(match[0].length);heading.setAttribute('aria-label',`Krok ${match[1]}: ${heading.textContent}`);}});
   const dialog = document.querySelector<HTMLDialogElement>('#guide-lightbox');
   const enlarged = dialog?.querySelector<HTMLImageElement>('img');
   const closeButton = dialog?.querySelector<HTMLButtonElement>('button');
