@@ -70,6 +70,6 @@ Před plošným nasazením doporučuji s pověřencem posoudit účel zpracován
 4. Připravte postup pro nástup a odchod zaměstnanců.
 5. Proškolte uživatele a teprve potom rozšiřujte nasazení.
 
-Nemusíte vytvářet vlastní uživatelské návody. Na tomto webu jsou zdarma k dispozici české postupy pro [založení účtu](/zalozeni-uctu/), [instalaci na počítači](/pocitac/), [první kroky](/prvni-kroky/), [přenos hesel](/prenos-hesel/) i [zabezpečení účtu](/zabezpeceni/).
+Nemusíte vytvářet vlastní uživatelské návody. Na tomto webu jsou zdarma k dispozici české postupy pro [založení účtu](/zalozeni-uctu/), [instalaci na počítači](/pocitac/), [práci s hesly](/prvni-kroky/), [přenos hesel](/prenos-hesel/) i [zabezpečení účtu](/zabezpeceni/).
 
 <a class="action-link" href="/">Přejít na přehled návodů</a>
