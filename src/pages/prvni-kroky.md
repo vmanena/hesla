@@ -1,6 +1,6 @@
 ---
 layout: ../layouts/Guide.astro
-title: "První kroky"
+title: "Práce s hesly"
 ---
 
 > **Než začnete**
