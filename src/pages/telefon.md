@@ -23,12 +23,12 @@ Pokud jste si účet založili podle našeho návodu, vyberte evropský server *
 
 Postupujte podle pokynů v aplikaci Bitwarden. Ta vás provede nastavením automatického vyplňování hesel v telefonu. Podrobnosti se mohou lišit podle operačního systému a jeho verze.
 
-### Další informace
-
-Podrobné postupy najdete v oficiální dokumentaci Bitwardenu (v angličtině).
-
-[První kroky v mobilní aplikaci](https://bitwarden.com/help/getting-started-mobile/)
+Podrobné postupy nastavení najdete v oficiální dokumentaci Bitwardenu (v angličtině):
 
 [Automatické vyplňování v Androidu](https://bitwarden.com/help/auto-fill-android/)
 
 [Automatické vyplňování v iOS](https://bitwarden.com/help/auto-fill-ios/)
+
+### Další informace
+
+[První kroky v mobilní aplikaci (v angličtině)](https://bitwarden.com/help/getting-started-mobile/)
