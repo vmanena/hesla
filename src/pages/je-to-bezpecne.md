@@ -67,6 +67,6 @@ Ano. Základní ochrana osobního trezoru šifrováním není podmíněna placen
 
 [Časté otázky k bezpečnosti (Bitwarden)](https://bitwarden.com/help/security-faqs/)
 
-- [Technická dokumentace zabezpečení (Bitwarden)](https://bitwarden.com/help/bitwarden-security-white-paper/)
+[Technická dokumentace zabezpečení (Bitwarden)](https://bitwarden.com/help/bitwarden-security-white-paper/)
 
 Odkazované odborné materiály jsou převážně v angličtině. Tato stránka je nezávislým vysvětlením, nikoli vlastním bezpečnostním auditem Bitwardenu.
