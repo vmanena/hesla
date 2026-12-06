@@ -124,4 +124,5 @@ Pokud máte zapnuté vícefázové ověřování pomocí ověřovací aplikace, 
 
 [Rozšíření Bitwarden – oficiální dokumentace](https://bitwarden.com/help/getting-started-browserext/)
 
-- [Výběr serveru](https://bitwarden.com/help/choose-my-server/)
+[Výběr serveru](https://bitwarden.com/help/choose-my-server/)
+
