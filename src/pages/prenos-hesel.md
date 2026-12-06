@@ -20,7 +20,34 @@ Následující postup ukazuje přenos hesel pomocí rozšíření Bitwardenu v p
 
 ### 1. Exportujte hesla z Google Chrome
 
-Do adresního řádku prohlížeče Chrome zadejte `chrome://password-manager/settings` a stiskněte Enter. Vyhledejte sekci **Export hesel** a klikněte na tlačítko **Stáhnout soubor**.
+V prohlížeči Chrome otevřete nabídku se třemi tečkami, přejděte do **Nastavení** a vyhledejte Správce hesel Google. V něm otevřete **Nastavení**.
+
+Nebo zkopírujte následující adresu, vložte ji do adresního řádku prohlížeče Chrome a stiskněte Enter.
+
+<div style="display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:12px 0 20px">
+  <code style="overflow-wrap:anywhere">chrome://password-manager/settings</code>
+  <button type="button" id="copy-chrome-address" hidden style="font:inherit;font-size:.9rem;color:var(--blue);background:white;border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer;align-items:center;gap:6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>Kopírovat adresu</button>
+  <span id="copy-chrome-status" role="status" style="font-size:.9rem"></span>
+</div>
+
+<script>
+  const copyButton = document.getElementById('copy-chrome-address');
+  const copyStatus = document.getElementById('copy-chrome-status');
+  if (copyButton && copyStatus && navigator.clipboard) {
+    copyButton.hidden = false;
+    copyButton.style.display = 'inline-flex';
+    copyButton.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('chrome://password-manager/settings');
+        copyStatus.textContent = 'Adresa zkopírována.';
+      } catch {
+        copyStatus.textContent = 'Adresu označte a zkopírujte ručně.';
+      }
+    });
+  }
+</script>
+
+Vyhledejte sekci **Export hesel** a klikněte na tlačítko **Stáhnout soubor**.
 
 <figure class="guide-screenshot">
   <a href="/screenshots/prenos-hesel/01-export-chrome.png" target="_blank" rel="noopener noreferrer"><img src="/screenshots/prenos-hesel/01-export-chrome.png" alt="Export hesel ve Správci hesel Google." width="801" height="756" loading="lazy" decoding="async" /></a>
