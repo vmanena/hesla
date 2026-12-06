@@ -37,7 +37,7 @@ Podrobné postupy nastavení najdete v oficiální dokumentaci Bitwardenu (v ang
 
 <a class="action-link" href="/zabezpeceni/">Zabezpečení účtu →</a>
 
-<a class="action-link secondary" href="/pocitac/">Bitwarden na počítači →</a>
+<a class="action-link" href="/pocitac/">Bitwarden na počítači →</a>
 
 ### Další informace
 
