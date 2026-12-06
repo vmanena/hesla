@@ -113,5 +113,5 @@ Otevřete [vault.bitwarden.eu](https://vault.bitwarden.eu/), přihlaste se a kli
 
 <a class="action-link" href="/zabezpeceni/">Zabezpečení účtu →</a>
 
-<a class="action-link secondary" href="/prenos-hesel/">Přenos stávajících hesel →</a>
+<a class="action-link" href="/prenos-hesel/">Přenos stávajících hesel →</a>
 
