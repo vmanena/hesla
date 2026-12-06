@@ -78,7 +78,5 @@ Pokud používáte Bitwarden jako výchozího správce hesel, zkontrolujte v nas
 
 ## Co dál?
 
-<a class="action-link" href="/prvni-kroky/">První kroky →</a>
-
-<a class="action-link secondary" href="/zabezpeceni/">Zabezpečení účtu →</a>
+<a class="action-link" href="/zabezpeceni/">Zabezpečení účtu →</a>
 
