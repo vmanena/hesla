@@ -37,3 +37,7 @@ Po vyplnění hesla klikněte na **Uložit do Bitwardenu**. V pravém horním ro
 </figure>
 
 Bitwarden si zapamatuje přihlašovací údaje za vás. Vygenerované heslo si nemusíte pamatovat ani nikam zapisovat. Dokončete registraci podle pokynů webu. Samotné uložení údajů do Bitwardenu účet na webu nevytvoří.
+
+### Jak poznáte, že máte heslo uložené?
+
+U ikony Bitwardenu <img src="/screenshots/prvni-kroky/04-pocet-polozek.png" alt="Bitwarden s číslem 1" width="26" height="26" style="display:inline-block;vertical-align:middle;width:26px;height:26px" /> v liště prohlížeče se zobrazí číslo 1. Znamená to, že máte v trezoru uložené jedny přihlašovací údaje pro právě otevřený web. Pokud máte na stejném webu více účtů, může být číslo vyšší.
