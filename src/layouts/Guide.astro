@@ -31,8 +31,12 @@ article .guide-screenshot figcaption{font-size:.85rem;color:var(--muted);text-al
 #guide-lightbox .lightbox-close{font:inherit;font-weight:600;cursor:pointer;background:white;color:#172b45;border:0;border-radius:8px;padding:10px 16px;min-height:44px}
 #guide-lightbox .lightbox-close:focus-visible{outline:3px solid white;outline-offset:3px}
 html:has(#guide-lightbox[open]){overflow:hidden}
+article h3.guide-sources{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
 </style>
 <script>
+  document.querySelectorAll('article h3').forEach(heading => {
+    if (['Zdroje', 'Další informace'].includes(heading.textContent?.trim() ?? '')) heading.classList.add('guide-sources');
+  });
   document.querySelectorAll('article h2').forEach(heading=>{const match=heading.textContent?.match(/^(\d+)\.\s+/);if(match){heading.setAttribute('data-step',match[1]);heading.textContent=heading.textContent.slice(match[0].length);heading.setAttribute('aria-label',`Krok ${match[1]}: ${heading.textContent}`);}});
   const dialog = document.querySelector<HTMLDialogElement>('#guide-lightbox');
   const enlarged = dialog?.querySelector<HTMLImageElement>('img');
