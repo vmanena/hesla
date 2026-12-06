@@ -3,7 +3,12 @@ layout: ../layouts/Guide.astro
 title: "Potřebuji poradit"
 ---
 
-## Nedaří se mi přihlásit, i když zadávám správné údaje
+Vyberte problém, který potřebujete vyřešit:
+
+- [Nedaří se mi přihlásit, i když zadávám správné údaje](#prihlaseni)
+- [Nefunguje mi automatické vyplňování](#automaticke-vyplnovani)
+
+<h2 id="prihlaseni">Nedaří se mi přihlásit, i když zadávám správné údaje</h2>
 
 Nejprve zkontrolujte, zda se přihlašujete na správný server. Bitwarden používá dva oddělené regiony:
 
@@ -36,7 +41,7 @@ Můžete se také zkusit přihlásit přímo do webového trezoru na serveru, kd
 
 Pokud problém přetrvává, zkontrolujte e-mailovou adresu, rozložení klávesnice a klávesu Caps Lock.
 
-## Nefunguje mi automatické vyplňování
+<h2 id="automaticke-vyplnovani">Nefunguje mi automatické vyplňování</h2>
 
 Nejprve se podívejte na ikonu Bitwardenu v liště prohlížeče.
 
