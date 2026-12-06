@@ -5,8 +5,10 @@ title: "Potřebuji poradit"
 
 Vyberte problém, který potřebujete vyřešit:
 
-- [Nedaří se mi přihlásit, i když zadávám správné údaje](#prihlaseni)
-- [Nefunguje mi automatické vyplňování](#automaticke-vyplnovani)
+<nav aria-label="Přehled otázek">
+  <a href="#prihlaseni" style="display:flex;align-items:flex-start;gap:8px;margin:8px 0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="m6 9 6 6 6-6"/></svg><span>Nedaří se mi přihlásit, i když zadávám správné údaje</span></a>
+  <a href="#automaticke-vyplnovani" style="display:flex;align-items:flex-start;gap:8px;margin:8px 0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="m6 9 6 6 6-6"/></svg><span>Nefunguje mi automatické vyplňování</span></a>
+</nav>
 
 <h2 id="prihlaseni">Nedaří se mi přihlásit, i když zadávám správné údaje</h2>
 
