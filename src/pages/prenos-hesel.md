@@ -25,7 +25,7 @@ Vyberte, odkud chcete hesla přenést. Následující návody Bitwardenu jsou v 
 
 Následující postup ukazuje přenos hesel pomocí rozšíření Bitwardenu v prohlížeči Chrome ve Windows.
 
-## 1. Exportujte hesla z Google Chrome
+### 1. Exportujte hesla z Google Chrome
 
 Do adresního řádku prohlížeče Chrome zadejte `chrome://password-manager/settings` a stiskněte Enter. Vyhledejte sekci **Export hesel** a klikněte na tlačítko **Stáhnout soubor**.
 
@@ -43,7 +43,7 @@ Zobrazí-li se výzva k ověření totožnosti, zadejte heslo k počítači a kl
 
 Hesla se uloží do souboru CSV. Zapamatujte si, kam jste soubor uložili.
 
-## 2. Importujte hesla do Bitwardenu
+### 2. Importujte hesla do Bitwardenu
 
 Otevřete rozšíření Bitwardenu a odemkněte svůj trezor. V pravém dolním rohu klikněte na **Nastavení** a vyberte **Volby trezoru**.
 
@@ -66,11 +66,11 @@ V novém okně vyberte v části **Formát souboru** možnost **Chrome**. Klikn�
   <figcaption>Výběr formátu Chrome, souboru CSV a tlačítka Importovat.</figcaption>
 </figure>
 
-## 3. Zkontrolujte importovaná hesla
+### 3. Zkontrolujte importovaná hesla
 
 Otevřete svůj trezor a zkontrolujte, zda se přihlašovací údaje přenesly. Vyzkoušejte přihlášení k některému ze svých účtů. Import zbytečně neopakujte, mohl by vytvořit duplicitní položky.
 
-## 4. Odstraňte exportovaný soubor
+### 4. Odstraňte exportovaný soubor
 
 Po úspěšném importu a kontrole hesel smažte soubor CSV i z koše. Pokud se uložil také do synchronizované složky, zkontrolujte i její koš a případné další kopie.
 
