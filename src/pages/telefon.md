@@ -7,7 +7,7 @@ Bitwarden se vyplatí mít i v telefonu. Hesla se automaticky synchronizují mez
 
 Trezor můžete pohodlně odemykat také pomocí biometrie, například otiskem prstu nebo rozpoznáním obličeje, pokud to vaše zařízení podporuje.
 
-Pokud už máte účet v Bitwardenu, nemusíte zakládat nový. Stačí se přihlásit ke stejnému účtu jako na počítači.
+Aby synchronizace hesel fungovala, musíte být na všech zařízeních přihlášeni ke stejnému účtu Bitwardenu.
 
 ## 1. Nainstalujte si Bitwarden
 
