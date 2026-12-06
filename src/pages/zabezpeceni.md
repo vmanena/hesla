@@ -9,11 +9,8 @@ Dvoufázové přihlašování chrání váš účet dalším ověřovacím kroke
 
 ### 1. Připravte si mobilní ověřovací aplikaci
 
-Pokud již používáte mobilní ověřovací aplikaci, můžete ji použít i pro Bitwarden. Pokud žádnou nemáte, nainstalujte si do telefonu například jednu z následujících aplikací. Obě jsou zdarma a dostupné pro Android i iOS.
+Pokud již používáte mobilní ověřovací aplikaci, můžete ji použít i pro Bitwarden. Pokud žádnou nemáte, nainstalujte si do telefonu například [Google Authenticator](https://support.google.com/accounts/answer/1066447?hl=cs) nebo [Bitwarden Authenticator](https://bitwarden.com/products/authenticator/). Obě aplikace jsou zdarma a dostupné pro Android i iOS.
 
-**Google Authenticator** – [Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2) · [App Store](https://apps.apple.com/cz/app/google-authenticator/id388497605)
-
-**Bitwarden Authenticator** – [Oficiální stránka s odkazy ke stažení pro Android a iOS](https://bitwarden.com/products/authenticator/)
 
 ### 2. Otevřete nastavení zabezpečení účtu
 
