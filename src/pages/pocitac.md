@@ -8,7 +8,7 @@ verified: "6. 12. 2026"
 
 Bitwarden můžete používat přímo ve svém webovém prohlížeči pomocí rozšíření (doplňku). To vám umožní ukládat a automaticky vyplňovat přihlašovací údaje.
 
-<a class="action-link" href="https://get.bitwarden.com/" target="_blank" rel="noopener noreferrer">Nainstalovat rozšíření Bitwarden ↗</a>
+<a class="action-link" href="https://get.bitwarden.com/" target="_blank" rel="noopener noreferrer">Nainstalovat rozšíření Bitwarden</a>
 
 Odkaz vás přesměruje na instalaci rozšíření pro prohlížeč, který právě používáte.
 
