@@ -15,6 +15,7 @@ Vyberte, co se chcete naučit:
 <nav aria-label="Přehled návodu">
   <a href="#vytvoreni-noveho-uctu-na-webu" style="display:flex;align-items:flex-start;gap:8px;margin:8px 0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="m6 9 6 6 6-6"/></svg><span>Vytvoření nového účtu na webu</span></a>
   <a href="#prihlaseni-pomoci-ulozeneho-hesla" style="display:flex;align-items:flex-start;gap:8px;margin:8px 0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="m6 9 6 6 6-6"/></svg><span>Přihlášení pomocí uloženého hesla</span></a>
+  <a href="#rucni-pridani-udaju" style="display:flex;align-items:flex-start;gap:8px;margin:8px 0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="m6 9 6 6 6-6"/></svg><span>Ruční přidání údajů do trezoru</span></a>
 </nav>
 
 <h2 id="vytvoreni-noveho-uctu-na-webu">Vytvoření nového účtu na webu</h2>
@@ -78,4 +79,32 @@ Klikněte na ikonu Bitwardenu v liště prohlížeče. U příslušné položky 
     <img src="/screenshots/prvni-kroky/07-kopirovani.png" alt="Nabídka kopírování uživatelského jména nebo hesla." width="610" height="638" loading="lazy" decoding="async" />
   </a>
   <figcaption>Nabídka kopírování uživatelského jména nebo hesla. Kliknutím snímek zvětšíte.</figcaption>
+</figure>
+
+<h2 id="rucni-pridani-udaju">Ruční přidání údajů do trezoru</h2>
+
+### Přidání položky v rozšíření
+
+Otevřete rozšíření Bitwardenu a klikněte na modré tlačítko **+** v pravém dolním rohu. Vyberte typ položky, kterou chcete vytvořit.
+
+Bitwarden nemusíte používat pouze k ukládání hesel k webovým stránkám. Pomocí položky **Poznámka** můžete bezpečně uchovávat například PIN k SIM kartě, kombinaci k číselnému zámku nebo licenční klíče k programům.
+
+<figure class="guide-screenshot">
+  <a href="/screenshots/prvni-kroky/08-rucni-pridani.png" target="_blank" rel="noopener noreferrer" aria-label="Zvětšit snímek">
+    <img src="/screenshots/prvni-kroky/08-rucni-pridani.png" alt="Nabídka typů nových položek v rozšíření Bitwardenu." width="492" height="611" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Nabídka typů nových položek v rozšíření Bitwardenu. Kliknutím snímek zvětšíte.</figcaption>
+</figure>
+
+### Přidání položky ve webovém trezoru
+
+Nové položky můžete přidávat také přímo ve webovém trezoru. Pokud jste si založili účet podle našeho návodu, používáte evropský server.
+
+Otevřete [vault.bitwarden.eu](https://vault.bitwarden.eu/), přihlaste se a klikněte na tlačítko **+ Přidat** v pravém horním rohu.
+
+<figure class="guide-screenshot">
+  <a href="/screenshots/prvni-kroky/09-webovy-trezor.png" target="_blank" rel="noopener noreferrer" aria-label="Zvětšit snímek">
+    <img src="/screenshots/prvni-kroky/09-webovy-trezor.png" alt="Tlačítko Přidat ve webovém trezoru Bitwardenu." width="1102" height="649" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Tlačítko Přidat ve webovém trezoru Bitwardenu. Kliknutím snímek zvětšíte.</figcaption>
 </figure>
