@@ -5,8 +5,6 @@ title: "Zabezpečení účtu"
 
 Dvoufázové přihlašování chrání váš účet dalším ověřovacím krokem. Kromě hlavního hesla budete při přihlášení potřebovat také ověřovací kód.
 
-[Oficiální nápověda k zabezpečení](https://bitwarden.com/help/)
-
 ## Dvoufázové ověření pomocí mobilní aplikace
 
 ### 1. Otevřete nastavení zabezpečení účtu
@@ -70,3 +68,19 @@ Kód si vytiskněte nebo opište a uložte na bezpečné místo mimo trezor. Pom
 ### 4. Vyzkoušejte přihlášení
 
 V anonymním okně prohlížeče otevřete webový trezor a přihlaste se. Pokud Bitwarden požádá o ověřovací kód, opište aktuální kód z mobilní aplikace. Původní přihlášenou relaci zatím ponechte otevřenou.
+
+## Další možnosti zabezpečení
+
+Další nastavení a způsoby zabezpečení najdete v oficiální dokumentaci Bitwardenu (v angličtině).
+
+[Další způsoby dvoufázového přihlašování – ověřování e-mailem](https://bitwarden.com/help/setup-two-step-login-email/)
+
+[Automatické zamykání a odhlašování trezoru](https://bitwarden.com/help/vault-timeout/)
+
+[Odemykání trezoru pomocí PINu](https://bitwarden.com/help/unlock-with-pin/)
+
+[Odemykání trezoru pomocí biometrických údajů](https://bitwarden.com/help/biometrics/)
+
+[Rozdíl mezi přihlášením a odemknutím trezoru](https://bitwarden.com/help/understand-log-in-vs-unlock/)
+
+[Oficiální nápověda Bitwardenu](https://bitwarden.com/help/)
