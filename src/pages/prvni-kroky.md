@@ -85,7 +85,7 @@ Klikněte na ikonu Bitwardenu v liště prohlížeče. U příslušné položky 
 
 ### Přidání položky v rozšíření
 
-Otevřete rozšíření Bitwardenu a klikněte na modré tlačítko **+** v pravém dolním rohu. Vyberte typ položky, kterou chcete vytvořit.
+Otevřete v prohlížeči rozšíření Bitwardenu a klikněte na modré tlačítko **+** v pravém dolním rohu. Vyberte typ položky, kterou chcete vytvořit.
 
 Bitwarden nemusíte používat pouze k ukládání hesel k webovým stránkám. Pomocí položky **Poznámka** můžete bezpečně uchovávat například PIN k SIM kartě, kombinaci k číselnému zámku nebo licenční klíče k programům.
 
