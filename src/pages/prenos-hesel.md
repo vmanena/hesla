@@ -76,3 +76,9 @@ Po úspěšném importu a kontrole hesel smažte soubor CSV i z koše. Pokud se 
 
 Pokud používáte Bitwarden jako výchozího správce hesel, zkontrolujte v nastavení Správce hesel Google, že je vypnutá volba **Nabízet ukládání hesel a přístupových klíčů**. Na prvním snímku je tato volba již vypnutá a ovládaná rozšířením Bitwarden.
 
+## Co dál?
+
+<a class="action-link" href="/prvni-kroky/">První kroky →</a>
+
+<a class="action-link secondary" href="/zabezpeceni/">Zabezpečení účtu →</a>
+
