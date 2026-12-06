@@ -41,3 +41,34 @@ Bitwarden si zapamatuje přihlašovací údaje za vás. Vygenerované heslo si n
 ### Jak poznáte, že máte heslo uložené?
 
 U ikony Bitwardenu <img src="/screenshots/prvni-kroky/04-pocet-polozek.png" alt="Bitwarden s číslem 1" width="26" height="26" style="display:inline-block;vertical-align:middle;width:26px;height:26px" /> v liště prohlížeče se zobrazí číslo 1. Znamená to, že máte v trezoru uložené jedny přihlašovací údaje pro právě otevřený web. Pokud máte na stejném webu více účtů, může být číslo vyšší.
+
+## Přihlášení pomocí uloženého hesla
+
+**Otevřete web, na kterém se chcete přihlásit.** Číslo 1 u ikony Bitwardenu v liště prohlížeče znamená, že pro tento web máte v trezoru uložené jedny přihlašovací údaje.
+
+<figure class="guide-screenshot">
+  <a href="/screenshots/prvni-kroky/05-web.png" target="_blank" rel="noopener noreferrer" aria-label="Zvětšit snímek">
+    <img src="/screenshots/prvni-kroky/05-web.png" alt="Ikona Bitwardenu s jedničkou na otevřeném webu." width="1482" height="274" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Ikona Bitwardenu s jedničkou na otevřeném webu. Kliknutím snímek zvětšíte.</figcaption>
+</figure>
+
+**Klikněte do pole pro e-mail nebo uživatelské jméno.** Bitwarden vám nabídne uložené přihlašovací údaje pro tento web. Klikněte na požadovaný účet. Bitwarden vyplní uživatelské jméno i heslo. Poté klikněte na tlačítko **Přihlásit se**. Heslo nemusíte znát, opisovat ani kopírovat.
+
+<figure class="guide-screenshot">
+  <a href="/screenshots/prvni-kroky/06-vyplneni.png" target="_blank" rel="noopener noreferrer" aria-label="Zvětšit snímek">
+    <img src="/screenshots/prvni-kroky/06-vyplneni.png" alt="Nabídka uložených přihlašovacích údajů ve formuláři." width="643" height="690" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Nabídka uložených přihlašovacích údajů ve formuláři. Kliknutím snímek zvětšíte.</figcaption>
+</figure>
+
+### Když automatické vyplňování nefunguje
+
+Klikněte na ikonu Bitwardenu v liště prohlížeče. U příslušné položky můžete použít tlačítko **Vyplnit**. Pokud ani tento způsob nefunguje, klikněte na ikonu kopírování a vyberte **Kopírovat uživatelské jméno** nebo **Kopírovat heslo**. Zkopírované údaje vložte do příslušných polí formuláře pomocí Ctrl + V.
+
+<figure class="guide-screenshot">
+  <a href="/screenshots/prvni-kroky/07-kopirovani.png" target="_blank" rel="noopener noreferrer" aria-label="Zvětšit snímek">
+    <img src="/screenshots/prvni-kroky/07-kopirovani.png" alt="Nabídka kopírování uživatelského jména nebo hesla." width="610" height="638" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Nabídka kopírování uživatelského jména nebo hesla. Kliknutím snímek zvětšíte.</figcaption>
+</figure>
