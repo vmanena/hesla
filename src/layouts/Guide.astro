@@ -37,6 +37,16 @@ html:has(#guide-lightbox[open]){overflow:hidden}
 article h3.guide-sources{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
 article h3[data-step]{display:flex;align-items:center;gap:10px;color:var(--blue);margin-top:28px;font-size:1.2rem}
 article h3[data-step]::before{content:attr(data-step);display:grid;place-items:center;flex:0 0 30px;height:30px;border-radius:50%;background:var(--blue);color:white;font-size:1rem;font-weight:700}
+/* Jednotný vzhled tabulek v návodech. */
+article table{width:100%;margin:24px 0;border:1px solid var(--line);border-radius:12px;border-collapse:separate;border-spacing:0;overflow:hidden;font-size:1rem}
+article th,article td{padding:14px 16px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+article thead th{background:var(--blue);color:white;font-weight:700}
+article tbody td{border-top:1px solid var(--line)}
+article tbody tr:nth-child(even){background:#edf4fc}
+article tbody tr:nth-child(odd){background:white}
+article table th:first-child,article table td:first-child{width:30%}
+article tbody td:first-child{font-weight:600;color:var(--blue)}
+@media(max-width:540px){article table{font-size:.9rem}article th,article td{padding:10px 8px}article table th:first-child,article table td:first-child{width:34%}}
 </style>
 <script>
   document.querySelectorAll('article h3').forEach(heading => {
