@@ -108,3 +108,10 @@ Otevřete [vault.bitwarden.eu](https://vault.bitwarden.eu/), přihlaste se a kli
   </a>
   <figcaption>Tlačítko Přidat ve webovém trezoru Bitwardenu. Kliknutím snímek zvětšíte.</figcaption>
 </figure>
+
+## Co dál?
+
+<a class="action-link" href="/zabezpeceni/">Zabezpečení účtu →</a>
+
+<a class="action-link secondary" href="/prenos-hesel/">Přenos stávajících hesel →</a>
+
