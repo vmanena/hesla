@@ -19,7 +19,14 @@ const guides=[
 <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16 M14 6l6 6-6 6"/></svg>
 </a>
 <div class="cards">{guides.map(([url,title,desc,path])=><a class="tile" href={'/'+url+'/'}><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d={path}/></svg><strong>{title}</strong><span>{desc}</span></a>)}</div>
+<section class="security-section" aria-labelledby="security-title">
+<a class="tile security-tile" href="/je-to-bezpecne/">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z M9 12l2 2 4-4"/></svg>
+<div><h2 id="security-title">Je to bezpečné?</h2><span>Proč můžete Bitwardenu svěřit svá hesla? Jak jsou chráněna a kdo kontroluje bezpečnost samotného Bitwardenu?</span><strong class="security-more">Zjistit více o bezpečnosti →</strong></div>
+</a>
+</section>
 </Layout>
 <style>
 h1{margin:8px 0 16px}.intro{max-width:720px}.notice{font-size:.9rem}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.tile svg{width:32px;height:32px;display:block;margin-bottom:12px}.featured{display:flex;align-items:center;gap:18px;background:var(--blue);color:white;margin-bottom:16px;border-color:var(--blue)}.featured:hover,.featured:focus-visible{background:#194781}.featured span{color:white}.featured strong{font-size:1.35rem}.featured svg{flex-shrink:0;margin:0}.featured .arrow{margin-left:auto;width:24px}@media(max-width:540px){.cards{grid-template-columns:1fr}.featured{gap:12px;padding:18px}.featured .arrow{display:none}}
+.security-section{margin-top:24px}.security-tile{display:flex;align-items:flex-start;gap:18px;background:#edf4fc}.security-tile svg{flex-shrink:0;margin:3px 0 0;color:var(--blue)}.security-tile h2{margin:0 0 8px;font-size:1.35rem;color:var(--blue)}.security-more{display:block;margin-top:12px;color:var(--blue);font-size:1rem}
 </style>
