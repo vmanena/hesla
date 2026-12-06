@@ -3,10 +3,32 @@ layout: ../layouts/Guide.astro
 title: "Bitwarden v telefonu"
 ---
 
-Podrobný český návod připravujeme. Zatím můžete využít oficiální dokumentaci Bitwardenu v angličtině.
+Bitwarden můžete používat také v telefonu. Pokud už máte účet, nemusíte zakládat nový. Po přihlášení budete mít přístup i k heslům uloženým na počítači.
 
-<nav aria-label="Oficiální návody">
-  <a href="https://bitwarden.com/help/auto-fill-android/" style="display:block;margin:8px 0"><span>Bitwarden pro Android – automatické vyplňování hesel</span></a>
-  <a href="https://bitwarden.com/help/auto-fill-ios/" style="display:block;margin:8px 0"><span>Bitwarden pro iOS – automatické vyplňování hesel</span></a>
-  <a href="https://bitwarden.com/help/getting-started-mobile/" style="display:block;margin:8px 0"><span>První kroky s mobilní aplikací (Android a iOS)</span></a>
-</nav>
+## 1. Nainstalujte si Bitwarden
+
+Stáhněte si oficiální aplikaci podle operačního systému svého telefonu.
+
+<a class="action-link" href="https://play.google.com/store/apps/details?id=com.x8bit.bitwarden">Android – Google Play</a>
+
+<a class="action-link" href="https://apps.apple.com/cz/app/bitwarden-password-manager/id1137397744">iPhone – App Store</a>
+
+## 2. Přihlaste se ke svému účtu
+
+Spusťte aplikaci a přihlaste se pomocí své e-mailové adresy a hlavního hesla.
+
+Pokud jste si účet založili podle našeho návodu, vyberte evropský server **bitwarden.eu**. Pokud máte zapnuté dvoufázové přihlašování, proveďte také požadované ověření.
+
+## 3. Nastavte automatické vyplňování hesel
+
+Postupujte podle pokynů v aplikaci Bitwarden. Ta vás provede nastavením automatického vyplňování hesel v telefonu. Podrobnosti se mohou lišit podle operačního systému a jeho verze.
+
+### Další informace
+
+Podrobné postupy najdete v oficiální dokumentaci Bitwardenu (v angličtině).
+
+[První kroky v mobilní aplikaci](https://bitwarden.com/help/getting-started-mobile/)
+
+[Automatické vyplňování v Androidu](https://bitwarden.com/help/auto-fill-android/)
+
+[Automatické vyplňování v iOS](https://bitwarden.com/help/auto-fill-ios/)
