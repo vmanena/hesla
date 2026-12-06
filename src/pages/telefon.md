@@ -33,6 +33,12 @@ Podrobné postupy nastavení najdete v oficiální dokumentaci Bitwardenu (v ang
 
 [Automatické vyplňování v iOS](https://bitwarden.com/help/auto-fill-ios/)
 
+## Co dál?
+
+<a class="action-link" href="/zabezpeceni/">Zabezpečení účtu →</a>
+
+<a class="action-link secondary" href="/pocitac/">Bitwarden na počítači →</a>
+
 ### Další informace
 
 [První kroky v mobilní aplikaci (v angličtině)](https://bitwarden.com/help/getting-started-mobile/)
