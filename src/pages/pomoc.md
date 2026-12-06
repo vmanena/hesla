@@ -38,7 +38,13 @@ Pokud problém přetrvává, zkontrolujte e-mailovou adresu, rozložení kláves
 
 ## Nefunguje mi automatické vyplňování
 
-Ověřte, že je trezor odemčený a rozšíření nebo automatické vyplňování povolené.
+Nejprve se podívejte na ikonu Bitwardenu v liště prohlížeče.
+
+<img src="/screenshots/pomoc/02-neprihlaseno.png" alt="" width="20" height="20" style="display:inline-block;vertical-align:middle;margin:0 4px 2px 0;width:20px;height:20px" /> **Šedá ikona Bitwardenu** – nejste přihlášeni. Klikněte na ikonu a přihlaste se.
+
+<img src="/screenshots/pomoc/03-uzamceno.png" alt="" width="20" height="20" style="display:inline-block;vertical-align:middle;margin:0 4px 2px 0;width:20px;height:20px" /> **Modrá ikona Bitwardenu s malým zámečkem** – jste přihlášeni, ale trezor je uzamčený. Klikněte na ikonu a odemkněte trezor.
+
+Pokud automatické vyplňování nefunguje ani po odemknutí trezoru, ověřte, zda je rozšíření aktivní a automatické vyplňování povolené.
 
 ### Zdroje
 
