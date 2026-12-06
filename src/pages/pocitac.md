@@ -122,5 +122,6 @@ Pokud máte zapnuté vícefázové ověřování pomocí ověřovací aplikace, 
 
 ### Zdroje
 
-- [Rozšíření Bitwarden – oficiální dokumentace](https://bitwarden.com/help/getting-started-browserext/)
+[Rozšíření Bitwarden – oficiální dokumentace](https://bitwarden.com/help/getting-started-browserext/)
+
 - [Výběr serveru](https://bitwarden.com/help/choose-my-server/)
