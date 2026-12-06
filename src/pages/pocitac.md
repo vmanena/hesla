@@ -118,7 +118,7 @@ Pokud máte zapnuté vícefázové ověřování pomocí ověřovací aplikace, 
 
 ## Co dál?
 
-<a class="action-link" href="/prvni-kroky/">První kroky →</a>
+<a class="action-link" href="/telefon/">Bitwarden v telefonu →</a>
 
 ### Zdroje
 
