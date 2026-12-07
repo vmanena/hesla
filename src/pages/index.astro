@@ -18,6 +18,12 @@ const guides=[
 <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16 M14 6l6 6-6 6"/></svg>
 </a>
 <div class="cards">{guides.map(([url,title,desc,path])=><a class="tile" href={'/'+url+'/'}><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d={path}/></svg><strong>{title}</strong><span>{desc}</span></a>)}</div>
+<section class="security-section" aria-labelledby="password-title">
+<a class="tile security-tile password-tile" href="/bezpecna-hesla/">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z M12 8v4 M12 16h.01"/></svg>
+<div><h2 id="password-title">Jak bezpečně pracovat s hesly a proč je to důležité?</h2><span>Používáte stejné heslo na více místech? Spoléháte na to, že si všechna hesla zapamatujete? Zjistěte, proč jsou tyto návyky nebezpečné a jak se jich jednoduše zbavit. Bezpečná práce s hesly nemusí být složitá.</span><strong class="security-more">Co byste měli vědět o heslech →</strong></div>
+</a>
+</section>
 <section class="security-section" aria-labelledby="security-title">
 <a class="tile security-tile" href="/je-to-bezpecne/">
 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z M9 12l2 2 4-4"/></svg>
@@ -41,4 +47,5 @@ const guides=[
 h1{margin:8px 0 16px}.intro{max-width:720px}.notice{font-size:.9rem}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.tile svg{width:32px;height:32px;display:block;margin-bottom:12px}.featured{display:flex;align-items:center;gap:18px;background:var(--blue);color:white;margin-bottom:16px;border-color:var(--blue)}.featured:hover,.featured:focus-visible{background:#194781}.featured span{color:white}.featured strong{font-size:1.35rem}.featured svg{flex-shrink:0;margin:0}.featured .arrow{margin-left:auto;width:24px}@media(max-width:540px){.cards{grid-template-columns:1fr}.featured{gap:12px;padding:18px}.featured .arrow{display:none}}
 .security-section{margin-top:24px}.security-tile{display:flex;align-items:flex-start;gap:18px;background:#dce9fa;border-color:#bfd3ed}.security-tile svg{flex-shrink:0;margin:3px 0 0;color:var(--blue)}.security-tile h2{margin:0 0 8px;font-size:1.35rem;color:var(--blue)}.security-more{display:block;margin-top:12px;color:var(--blue);font-size:1rem}
 .coffee-tile{background:#ffdd00;border-color:#e4c600;color:#202020}.coffee-tile:hover,.coffee-tile:focus-visible{background:#f5d400;border-color:#bca200}.coffee-tile h2,.coffee-tile svg,.coffee-tile span,.coffee-tile .security-more{color:#202020}.coffee-paragraph{display:block;margin-top:12px}
+.password-tile{background:#fce8ee;border-color:#e8bdcc}.password-tile:hover,.password-tile:focus-visible{background:#f9dce6;border-color:#9b3155}.password-tile h2,.password-tile svg,.password-tile .security-more{color:#8c294b}.password-tile span{color:#49313a}
 </style>
