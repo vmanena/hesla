@@ -1,0 +1,67 @@
+---
+import Guide from '../layouts/Guide.astro';
+---
+<Guide frontmatter={{title:'Jak bezpečně pracovat s hesly a proč je to důležité?'}}>
+<p>Hesla chrání váš e-mail, fotografie, peníze i další osobní údaje. Několik jednoduchých návyků vám pomůže chránit všechny účty, aniž byste si museli pamatovat desítky hesel.</p>
+<h2>Pro každý účet jiné heslo</h2>
+<p>Pokud unikne heslo z jednoho e-shopu, útočníci ho mohou automaticky vyzkoušet u vašeho e-mailu nebo sociálních sítí. Jedinečné heslo zabrání tomu, aby únik jednoho hesla ohrozil další účty. Nestačí ani měnit koncovku stejného hesla podle názvu služby.</p>
+<h2>Dlouhá a nepředvídatelná hesla</h2>
+<p>Heslo jako Praha2026! sice obsahuje velké písmeno, číslice a speciální znak, ale je předvídatelné. Pro běžné účty nechte správce hesel generovat náhodná hesla o délce alespoň 16 znaků, pokud to služba umožňuje.</p>
+<section class="tester" aria-labelledby="tester-title">
+<h3 id="tester-title">Vyzkoušejte si sílu hesla</h3>
+<p>Vyzkoušejte různá <strong>vymyšlená hesla. Nezadávejte svá skutečná hesla.</strong> Vyhodnocení probíhá pouze ve vašem prohlížeči. Zadaný text nikam neodesíláme ani neukládáme.</p>
+<label for="practice-password">Vymyšlené heslo</label>
+<div class="field"><input id="practice-password" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="256" /><button id="show-password" type="button" aria-pressed="false">Zobrazit</button><button id="clear-password" type="button">Vymazat</button></div>
+<div class="meter" aria-hidden="true"><div id="strength-bar"></div></div>
+<p id="strength-result" role="status">Zadejte vymyšlené heslo.</p>
+<p class="small">Jde o orientační ukázku délky a některých předvídatelných vzorů, nikoli o skutečný test odolnosti proti prolomení. Pomůcka nekontroluje databáze uniklých hesel a nepozná, zda heslo používáte na více místech.</p>
+<noscript>Pro interaktivní ukázku je nutné povolit JavaScript.</noscript>
+</section>
+<h2>Bezpečné heslo si nemusíte pamatovat</h2>
+<p>Pro běžné účty je ideální dlouhé, náhodně vygenerované heslo, které zná váš správce hesel a které nikde jinde nepoužíváte. Správce ho uloží a pomůže vám ho vyplnit.</p>
+<blockquote><p><strong>Neučte se pamatovat si desítky složitých hesel. Naučte se je bezpečně spravovat.</strong></p></blockquote>
+<h2>Jedno heslo si ale pamatovat musíte</h2>
+<p>Hlavní heslo správce hesel musí být silné a jedinečné. Dobrou volbou je dlouhá heslová fráze složená z několika nezávisle náhodně vybraných slov, například šesti. Nepoužívejte známé citáty, texty písní ani osobní údaje.</p>
+<h2>Hesla neměňte zbytečně</h2>
+<p>Silné a jedinečné heslo nemusíte pravidelně měnit jen kvůli uplynutí určité doby. Změňte ho, pokud máte podezření na únik, pokud je slabé nebo ho používáte i jinde.</p>
+<h2>Samotné heslo někdy nestačí</h2>
+<p>Zapněte vícefaktorové ověřování, zejména u e-mailu a správce hesel. Pokud služba nabízí přístupové klíče (passkeys), můžete je využít jako alternativu k heslům odolnější vůči phishingu.</p>
+<h2>Zjistěte, zda vaše údaje neunikly</h2>
+<p>Na webu <a href="https://haveibeenpwned.com/">Have I Been Pwned</a> můžete ověřit, zda se vaše e-mailová adresa objevila ve známých únicích dat. Pokud zjistíte únik hesla, změňte ho u dotčené služby i všude, kde jste ho používali. Ani negativní výsledek nezaručuje, že vaše údaje nikdy neunikly.</p>
+<h2>Co dál?</h2>
+<p><a class="action-link" href="/zalozeni-uctu/">Založení účtu v Bitwardenu →</a></p>
+<p><a class="action-link" href="/prvni-kroky/">Práce s hesly →</a></p>
+<h3>Zdroje</h3>
+<p><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST – Digital Identity Guidelines (v angličtině)</a></p>
+<p><a href="https://www.cisa.gov/secure-our-world/use-strong-passwords">CISA – Use Strong Passwords (v angličtině)</a></p>
+</Guide>
+<style>
+.tester{background:#fce8ee;border:1px solid #e8bdcc;border-radius:12px;padding:20px;margin:24px 0;color:#49313a}.tester h3{margin-top:0;color:#8c294b}.tester label{display:block;font-weight:600}.field{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}.field input{flex:1 1 200px;min-width:0;width:100%;font:inherit;padding:10px;border:1px solid #b88b9b;border-radius:8px;background:white;color:#172b45}.field button{font:inherit;font-size:.9rem;background:white;color:#8c294b;border:1px solid #b88b9b;border-radius:8px;padding:8px 12px;cursor:pointer}.field :focus-visible{outline:3px solid #8c294b;outline-offset:2px}.meter{height:10px;background:#e8ccd5;border-radius:8px;overflow:hidden}.meter div{height:100%;width:0;background:#9b3155;transition:width .15s}.small{font-size:.85rem}
+</style>
+<script>
+const input=document.querySelector<HTMLInputElement>('#practice-password');
+const show=document.querySelector<HTMLButtonElement>('#show-password');
+const clear=document.querySelector<HTMLButtonElement>('#clear-password');
+const bar=document.querySelector<HTMLElement>('#strength-bar');
+const result=document.querySelector<HTMLElement>('#strength-result');
+if(input&&show&&clear&&bar&&result){
+ const update=()=>{
+  const p=input.value; const n=Array.from(p).length;
+  if(!n){bar.style.width='0';result.textContent='Zadejte vymyšlené heslo.';return;}
+  const normalized=p.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const predictable=/(password|heslo|qwert[yz]|1234|abcd|admin|letmein|praha|1111)/.test(normalized)||/^(.)\1+$/.test(p)||/^(.{1,5})\1{2,}$/.test(p)||/^\d+$/.test(p);
+  let score=1;let message='Krátké heslo. Zkuste použít více znaků.';
+  if(predictable){message='Heslo obsahuje snadno rozpoznatelný vzor. Zkuste náhodně vygenerované heslo.';}
+  else if(n>=16){score=3;message='Dobrá délka a žádný z kontrolovaných jednoduchých vzorů. To ale samo o sobě nezaručuje bezpečnost. Důležitá je náhodnost a jedinečnost.';}
+  else if(n>=12){score=2;message='Lepší délka, ale zkuste alespoň 16 náhodných znaků.';}
+  bar.style.width=(score*100/3)+'%';bar.style.background=['','#a32d43','#946000','#237449'][score];
+  result.textContent=message;
+ };
+ input.addEventListener('input',update);
+ show.addEventListener('click',()=>{const visible=input.type==='password';input.type=visible?'text':'password';show.textContent=visible?'Skrýt':'Zobrazit';show.setAttribute('aria-pressed',String(visible));});
+ const reset=()=>{input.value='';input.type='password';show.textContent='Zobrazit';show.setAttribute('aria-pressed','false');update();};
+ clear.addEventListener('click',()=>{reset();input.focus();});
+ window.addEventListener('pagehide',reset);
+ reset();
+}
+</script>
