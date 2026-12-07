@@ -17,6 +17,12 @@ const guides=[
 <div><strong>Bitwarden ještě nemám</strong><span>Provedeme vás založením účtu a první instalací.</span></div>
 <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16 M14 6l6 6-6 6"/></svg>
 </a>
+<section class="security-section" aria-labelledby="security-title" style="margin-top:0;margin-bottom:16px">
+<a class="tile security-tile" href="/je-to-bezpecne/">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z M9 12l2 2 4-4"/></svg>
+<div><h2 id="security-title">Je to bezpečné?</h2><span>Proč můžete Bitwardenu svěřit svá hesla? Jak jsou chráněna a kdo kontroluje bezpečnost samotného Bitwardenu?</span><strong class="security-more">Zjistit více o bezpečnosti →</strong></div>
+</a>
+</section>
 <div class="cards">{guides.map(([url,title,desc,path])=><a class="tile" href={'/'+url+'/'}><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d={path}/></svg><strong>{title}</strong><span>{desc}</span></a>)}</div>
 <section class="security-section" aria-labelledby="password-title">
 <a class="tile security-tile password-tile" href="/bezpecna-hesla/">
@@ -24,12 +30,7 @@ const guides=[
 <div><h2 id="password-title">Jak bezpečně pracovat s hesly a proč je to důležité?</h2><span>Používáte stejné heslo na více místech? Spoléháte na to, že si všechna hesla zapamatujete? Zjistěte, proč jsou tyto návyky nebezpečné a jak se jich jednoduše zbavit. Bezpečná práce s hesly nemusí být složitá.</span><strong class="security-more">Co byste měli vědět o heslech →</strong></div>
 </a>
 </section>
-<section class="security-section" aria-labelledby="security-title">
-<a class="tile security-tile" href="/je-to-bezpecne/">
-<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z M9 12l2 2 4-4"/></svg>
-<div><h2 id="security-title">Je to bezpečné?</h2><span>Proč můžete Bitwardenu svěřit svá hesla? Jak jsou chráněna a kdo kontroluje bezpečnost samotného Bitwardenu?</span><strong class="security-more">Zjistit více o bezpečnosti →</strong></div>
-</a>
-</section>
+
 <section class="security-section" aria-labelledby="manager-title">
 <a class="tile security-tile" href="/proc-spravce-hesel/">
 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18 M6 6.5h.01 M9 6.5h.01"/></svg>
