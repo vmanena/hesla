@@ -28,11 +28,11 @@ import Guide from '../layouts/Guide.astro';
 <p>Hlavní heslo správce hesel musí být silné a jedinečné. Dobrou volbou je dlouhá heslová fráze složená z několika nezávisle náhodně vybraných slov, například šesti. Nepoužívejte známé citáty, texty písní ani osobní údaje.</p>
 <section class="tester" aria-labelledby="phrase-title">
 <h3 id="phrase-title">Vyzkoušejte si heslovou frázi</h3>
-<p>Jak by mohla vypadat dlouhá heslová fráze? Zkuste si představit příběh nebo obrázek, který spojuje následující slova.</p>
-<p id="phrase-output" class="phrase-output" role="status">Klikněte na tlačítko a vytvořte ukázku.</p>
-<button type="button" id="generate-phrase" class="phrase-button">Vygenerovat ukázkovou frázi</button>
-<p>Vidíte? Takovou kombinaci slov si můžete zapamatovat snáze než řetězec náhodných znaků. Pokud jsou slova skutečně náhodně vybrána z dostatečně velkého slovníku, je taková fráze pro útočníka velkou překážkou.</p>
-<p class="small"><strong>Pouze pro výuku:</strong> tato pomůcka používá malý slovník (285 slov). Ukázky nepoužívejte jako skutečná hesla. Pro hlavní heslo použijte důvěryhodný generátor heslových frází s rozsáhlým slovníkem. Ukázky vznikají pouze v prohlížeči a nikam se neodesílají.</p>
+<p>Jak by mohla vypadat dlouhá a snadno zapamatovatelná heslová fráze?</p>
+<p id="phrase-output" class="phrase-output" role="status">Můj-kaktus-potřebuje-nové-brýle</p>
+<button type="button" id="generate-phrase" class="phrase-button">Zobrazit další ukázkovou frázi</button>
+<p>Vidíte? Takovou větu si můžete zapamatovat mnohem snáze než změť písmen, číslic a speciálních znaků. Dlouhá fráze složená z náhodně vybraných slov může být pro útočníka velkou překážkou.</p>
+<p class="small"><strong>Pouze pro výuku:</strong> tyto věty jsou předem připravené ukázky zapamatovatelnosti. Nepoužívejte je jako skutečná hesla. Pro hlavní heslo použijte několik nezávisle náhodně vybraných slov z rozsáhlého slovníku. Smysluplné věty bývají předvídatelnější.</p>
 </section>
 <h2>Hesla neměňte zbytečně</h2>
 <p>Silné a jedinečné heslo nemusíte pravidelně měnit jen kvůli uplynutí určité doby. Změňte ho, pokud máte podezření na únik, pokud je slabé nebo ho používáte i jinde. U pracovních a školních účtů dodržujte také pravidla organizace a případné závazné požadavky.</p>
@@ -89,20 +89,14 @@ if(input&&show&&clear&&bar&&result){
  window.addEventListener('pagehide',reset);
  reset();
 }
-const phraseWords=["mrak","les","kočka","vlak","hrnek","kámen","most","řeka","lampa","tužka","okno","dveře","jablko","hruška","švestka","mrkev","cibule","paprika","brambora","citron","pomeranč","meloun","jahoda","malina","borůvka","houba","dub","buk","smrk","jedle","bříza","lípa","vrba","tráva","mech","kapradí","růže","tulipán","levandule","slunce","měsíc","hvězda","kometa","duha","déšť","sníh","vítr","bouře","mlha","mráz","led","rosa","kapka","potok","jezero","moře","ostrov","hora","údolí","louka","pole","zahrada","sad","cesta","stezka","silnice","tunel","věž","hrad","zámek","chalupa","stodola","škola","knihovna","obchod","pošta","náměstí","kašna","lavička","plot","brána","klíč","zvonek","stůl","židle","skříň","police","postel","polštář","deka","koberec","závěs","zrcadlo","hodiny","budík","obraz","rám","váza","miska","talíř","lžíce","vidlička","nůž","pánev","hrnec","konvice","láhev","sklenice","termoska","batoh","kufr","taška","kapsa","penál","sešit","kniha","papír","dopis","obálka","známka","razítko","mapa","kompas","dalekohled","fotoaparát","rádio","telefon","počítač","monitor","kabel","baterie","zásuvka","vypínač","kladivo","kleště","šroub","matice","hřebík","pilník","pila","vrtačka","metr","provaz","uzel","řetěz","kolo","koloběžka","autobus","tramvaj","loď","plachetnice","kotva","veslo","letadlo","balón","raketa","vrtule","motor","brzda","volant","sedlo","pedál","helma","rukavice","čepice","šála","kabát","bunda","košile","svetr","kalhoty","ponožka","bota","sandál","pásek","knoflík","zip","nit","jehla","nůžky","látka","vlna","bavlna","hedvábí","med","mouka","cukr","sůl","pepř","skořice","vanilka","kakao","čokoláda","chléb","rohlík","houska","sýr","máslo","mléko","jogurt","vejce","rýže","čočka","hrách","fazole","ořech","mandle","kokos","kaštan","žalud","šiška","semeno","květ","list","větev","kořen","kmen","kůra","písek","hlína","štěrk","skála","krystal","perla","mušle","korál","ryba","kapr","štika","pstruh","žába","čáp","volavka","kachna","husa","labuť","sova","orel","sokol","vrabec","kos","sýkora","vlaštovka","holub","motýl","včela","čmelák","beruška","mravenec","brouk","pavouk","šnek","ježek","zajíc","liška","vlk","medvěd","jelen","srna","veverka","kuna","vydra","bobr","kůň","osel","koza","ovce","kráva","pes","králík","myš","křeček","lev","tygr","zebra","žirafa","slon","opice","panda","tučňák","velryba","delfín","želva","ještěrka","krokodýl"];
+const phraseExamples=["Můj-kaktus-potřebuje-nové-brýle","Rád-snídám-ovesné-vločky-na-balkoně","V-lednici-bydlí-malý-tučňák","Moje-kočka-nerada-jezdí-tramvají","Každé-ráno-zalévám-fíkus-v-kuchyni","Na-zahradě-tancuje-modrý-slon","Můj-papoušek-čte-noviny-u-snídaně","V-sobotu-peču-koláč-pro-sousedy","Pod-postelí-spí-zelený-drak","Na-výlet-si-beru-žlutý-deštník"];
 const phraseButton=document.querySelector<HTMLButtonElement>('#generate-phrase');
 const phraseOutput=document.querySelector<HTMLElement>('#phrase-output');
 if(phraseButton&&phraseOutput){
- const generate=()=>{
-  const values=new Uint32Array(1);
-  const limit=Math.floor(4294967296/phraseWords.length)*phraseWords.length;
-  const selected=Array.from({length:6},()=>{
-   do{crypto.getRandomValues(values);}while(values[0]>=limit);
-   return phraseWords[values[0]%phraseWords.length];
-  });
-  phraseOutput.textContent=selected.join('-');
- };
- phraseButton.addEventListener('click',generate);
- generate();
+ let index=0;
+ phraseButton.addEventListener('click',()=>{
+  index=(index+1)%phraseExamples.length;
+  phraseOutput.textContent=phraseExamples[index];
+ });
 }
 </script>
