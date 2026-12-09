@@ -12,6 +12,8 @@ Před každou úpravou projektu si přečti tento soubor a zkontroluj aktuální
 
 - Leták je společný pro všechny správce hesel. Používej stejné soubory `/letaky/hesla-letak-A4.pdf` a `/letaky/hesla-letak.png`; nevytvářej produktové kopie. Stránky letáku zachovávají navigaci příslušné verze.
 
+- Zachovávej návaznost návodů pomocí sekce `Co dál?` a tlačítek `action-link` podle referenční verze. Samostatné odkazy na zdroje uváděj na jednotlivých řádcích bez odrážek.
+
 ## Technické řešení
 
 - Sdílej komponenty, šablony a styly Astro tam, kde je to praktické. Zachovej lokální písmo Inter a stávající adresy.
