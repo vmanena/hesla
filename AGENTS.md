@@ -10,6 +10,8 @@ Před každou úpravou projektu si přečti tento soubor a zkontroluj aktuální
 - Řízená duplicita obsahu je záměrná. Neslučuj obsah do univerzálních šablon pouze kvůli odstranění duplicity.
 - Zachovávej obdobnou strukturu, navigaci a rozsah návodů, včetně sekce pro ajťáky a ICT koordinátory a tiskových materiálů.
 
+- Leták je společný pro všechny správce hesel. Používej stejné soubory `/letaky/hesla-letak-A4.pdf` a `/letaky/hesla-letak.png`; nevytvářej produktové kopie. Stránky letáku zachovávají navigaci příslušné verze.
+
 ## Technické řešení
 
 - Sdílej komponenty, šablony a styly Astro tam, kde je to praktické. Zachovej lokální písmo Inter a stávající adresy.
