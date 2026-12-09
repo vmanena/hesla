@@ -25,3 +25,7 @@ Zkontrolujte několik důležitých položek a vyzkoušejte přihlášení. Ově
 ## 4. Nastavení prohlížeče
 
 Až budete mít přenos ověřený, můžete vypnout nabídky ukládání hesel v původním správci, aby se vám nezobrazovaly dvě konkurenční nabídky. S odstraněním původních údajů počkejte, dokud nemáte ověřenou obnovu a zálohu.
+
+## Co dál?
+
+<a class="action-link" href="/proton/zabezpeceni/">Zabezpečení účtu →</a>
