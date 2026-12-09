@@ -17,7 +17,9 @@ Používejte dlouhé unikátní heslo k účtu Proton, dvoufaktorové ověřová
 
 Podrobnosti najdete v návodu [Zabezpečení účtu](/proton/zabezpeceni/).
 
-## Zdroje
+<a class="action-link" href="/proton/zabezpeceni/">Jak zabezpečit svůj účet →</a>
+
+### Zdroje
 
 - [Oficiální bezpečnostní informace Proton Pass](https://proton.me/pass/security)
 - [Otevřený kód a audit Cure53](https://proton.me/blog/pass-open-source-security-audit)
