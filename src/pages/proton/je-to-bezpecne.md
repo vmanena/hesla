@@ -21,6 +21,8 @@ Podrobnosti najdete v návodu [Zabezpečení účtu](/proton/zabezpeceni/).
 
 ### Zdroje
 
-- [Oficiální bezpečnostní informace Proton Pass](https://proton.me/pass/security)
-- [Otevřený kód a audit Cure53](https://proton.me/blog/pass-open-source-security-audit)
-- [Proton Foundation](https://proton.me/foundation)
+[Oficiální bezpečnostní informace Proton Pass](https://proton.me/pass/security)
+
+[Otevřený kód a audit Cure53](https://proton.me/blog/pass-open-source-security-audit)
+
+[Proton Foundation](https://proton.me/foundation)
