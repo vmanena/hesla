@@ -3,18 +3,28 @@ layout: ../../layouts/Guide.astro
 title: Zabezpečení účtu
 ---
 
-> Pracovní prototyp. České názvy ovládacích prvků a snímky ještě ověřujeme.
+> Návod vychází z oficiální dokumentace. České názvy ovládacích prvků a vlastní snímky ještě ověřujeme.
 
-## 1. Dvoufaktorové ověřování
+## Dvoufaktorové ověřování
 
-V nastavení účtu Proton zapněte dvoufaktorové ověřování pomocí samostatné ověřovací aplikace nebo podporovaného bezpečnostního klíče.
+Účet Proton chrání přístup k trezoru i dalším službám Proton. V nastavení na [account.proton.me](https://account.proton.me/) vyhledejte zabezpečení účtu a dvoufaktorové ověřování. Použijte samostatnou ověřovací aplikaci nebo podporovaný bezpečnostní klíč podle návodu výrobce.
 
-## 2. Obnova přístupu
+Při nastavení si bezpečně uložte jednorázové záložní kódy mimo Proton Pass. Kód pro přihlášení do samotného účtu Proton neukládejte pouze do trezoru, který tímto účtem odemykáte.
 
-Bezpečně uložte obnovovací údaje mimo samotný trezor. Ověřte možnosti obnovy účtu i šifrovaných dat.
+[Oficiální návod s obrázky (anglicky)](https://proton.me/support/two-factor-authentication-2fa)
 
-## 3. Zamykání trezoru
+## Obnova přístupu
 
-Nastavte automatické zamykání na jednotlivých zařízeních. PIN pro zamknutí aplikace není náhradou dvoufaktorového ověření účtu.
+Proton rozlišuje obnovení přístupu k účtu a obnovení šifrovaných dat. Pouhá změna zapomenutého hesla prostřednictvím e-mailu nebo SMS nemusí zpřístupnit původní data.
 
-[Oficiální nápověda Proton](https://proton.me/support)
+V nastavení obnovy si připravte obnovovací frázi a další vhodné metody obnovy. Frázi uchovávejte bezpečně mimo trezor, například v uzamčené schránce. Nikomu ji nesdělujte.
+
+[Oficiální návod s obrázky (anglicky)](https://proton.me/support/set-account-recovery-methods)
+
+## Zamykání trezoru
+
+Na jednotlivých zařízeních nastavte dostupné možnosti automatického zamykání a odemykání. Zamknutí aplikace není totéž co odhlášení z účtu. Na veřejných počítačích se raději vůbec nepřihlašujte.
+
+## Kódy pro jiné služby
+
+Generování ověřovacích kódů pro jiné weby uvnitř Proton Pass je odlišná funkce od zabezpečení účtu Proton. Její dostupnost závisí na tarifu. U důležitých účtů zvažte samostatný autentizátor nebo bezpečnostní klíč.
