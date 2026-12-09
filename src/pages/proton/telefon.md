@@ -30,3 +30,9 @@ Nejprve si nainstalujte aplikaci, přihlaste se a nastavte automatické vyplňov
 Pokud zařízení podporuje biometrické odemykání, můžete je nastavit pro pohodlnější přístup. Telefon chraňte silným kódem a automatickým zamykáním. Biometrické odemykání nenahrazuje zabezpečení účtu.
 
 Přesné názvy systémových voleb se liší podle verze systému.
+
+## Co dál?
+
+<a class="action-link" href="/proton/zabezpeceni/">Zabezpečení účtu →</a>
+
+<a class="action-link" href="/proton/pocitac/">Proton Pass na počítači →</a>
