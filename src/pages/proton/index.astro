@@ -1,0 +1,55 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const guides=[
+['pocitac','Proton Pass na počítači','Instalace rozšíření prohlížeče.','M3 4h18v13H3z M8 21h8 M12 17v4'],
+['telefon','Proton Pass v telefonu','Instalace a automatické vyplňování.','M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z M11 18h2'],
+['prvni-kroky','Práce s hesly','Vytváření, ukládání a vyplňování hesel. Přidávání položek do trezoru.','M15 3a6 6 0 1 1-4 10L3 21v-4l4-4h3l1-1A6 6 0 0 1 15 3z M16 8h.01'],
+['zabezpeceni','Zabezpečení účtu','Dvoufaktorové ověřování.','M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z M9 12l2 2 4-4'],
+['prenos-hesel','Přenos hesel','Import stávajících hesel.','M3 7h17 M16 3l4 4-4 4 M21 17H4 M8 13l-4 4 4 4'],
+['pomoc','Potřebuji poradit','Nejčastější problémy a jejich řešení.','M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0z M9 9a3 3 0 0 1 6 0c0 2-3 2-3 4 M12 17h.01']
+];
+---
+<Layout>
+<h1>Hesla krok za krokem – Proton Pass</h1><p class="notice">Pracovní prototyp – návody a ilustrace zatím ověřujeme.</p>
+<p class="intro">Naučte se bezpečně spravovat svá hesla pomocí Proton Passu. Jednoduše a bez předchozích zkušeností. Proton Pass můžete používat zdarma, funguje ve většině běžných webových prohlížečů, na Windows, macOS a Linuxu i na telefonech s Androidem a iOS.</p>
+<section class="security-section" aria-labelledby="manager-title" style="margin-top:0;margin-bottom:16px">
+<a class="tile security-tile" href="/proton/proc-spravce-hesel/">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18 M6 6.5h.01 M9 6.5h.01"/></svg>
+<div><h2 id="manager-title">Proč používat samostatný správce hesel?</h2><span>Hesla už vám ukládá webový prohlížeč. Proč tedy používat Proton Pass? Seznamte se s výhodami samostatného správce hesel.</span><strong class="security-more">Zjistit více →</strong></div>
+</a>
+</section>
+<section class="security-section" aria-labelledby="security-title" style="margin-top:0;margin-bottom:16px">
+<a class="tile security-tile" href="/proton/je-to-bezpecne/">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z M9 12l2 2 4-4"/></svg>
+<div><h2 id="security-title">Je to bezpečné?</h2><span>Proč můžete Proton Passu svěřit svá hesla? Jak jsou chráněna a kdo kontroluje bezpečnost samotného Proton Passu?</span><strong class="security-more">Zjistit více o bezpečnosti →</strong></div>
+</a>
+</section>
+<a class="tile featured" href="/proton/zalozeni-uctu/">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 7 0 0 1 14 0v2 M19 8v6 M16 11h6"/></svg>
+<div><strong>Proton Pass ještě nemám</strong><span>Založte si účet a nainstalujte Proton Pass krok za krokem.</span></div>
+<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16 M14 6l6 6-6 6"/></svg>
+</a>
+<div class="cards">{guides.map(([url,title,desc,path])=><a class="tile" href={'/proton/'+url+'/'}><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d={path}/></svg><strong>{title}</strong><span>{desc}</span></a>)}</div>
+<section class="security-section" aria-labelledby="password-title">
+<a class="tile security-tile password-tile" href="/proton/bezpecna-hesla/">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z M12 8v4 M12 16h.01"/></svg>
+<div><h2 id="password-title">Jak bezpečně pracovat s hesly a proč je to důležité?</h2><span>Používáte stejné heslo na více místech? Spoléháte na to, že si všechna hesla zapamatujete? Zjistěte, proč jsou tyto návyky nebezpečné a jak se jich jednoduše zbavit. Bezpečná práce s hesly nemusí být složitá.</span><strong class="security-more">Co byste měli vědět o heslech →</strong></div>
+</a>
+</section>
+
+
+<p class="more-resources">Další metodiky, návody a pomůcky najdete na Maněna.info v sekci <a href="https://manena.info/bezpecnost/">Kybernetická bezpečnost</a>.</p>
+<section class="security-section" aria-labelledby="coffee-title">
+<a class="tile security-tile coffee-tile" href="https://buymeacoffee.com/vmanena">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8z M17 9h2a3 3 0 0 1 0 6h-2 M3 22h17 M8 2v3 M13 2v3"/></svg>
+<div><h2 id="coffee-title">Pomohly vám návody?</h2><span>Tvorba tohoto webu mi zabrala a ještě zabere dost času. Jako ostatně všechno, co na první pohled vypadá jednoduše.</span><span class="coffee-paragraph">Návody jsou zdarma a bez reklam. Pokud vám pomáhají a chcete podpořit jejich další tvorbu a aktualizaci, můžete mi koupit kafe.</span><strong class="security-more">Kupte mi kafe</strong></div>
+</a>
+</section>
+</Layout>
+<style>
+h1{margin:8px 0 16px}.intro{max-width:720px}.notice{font-size:.9rem}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.tile svg{width:32px;height:32px;display:block;margin-bottom:12px}.featured{display:flex;align-items:center;gap:18px;background:var(--blue);color:white;margin-bottom:16px;border-color:var(--blue)}.featured:hover,.featured:focus-visible{background:#4b329d}.featured span{color:white}.featured strong{font-size:1.35rem}.featured svg{flex-shrink:0;margin:0}.featured .arrow{margin-left:auto;width:24px}@media(max-width:540px){.cards{grid-template-columns:1fr}.featured{gap:12px;padding:18px}.featured .arrow{display:none}}
+.security-section{margin-top:24px}.security-tile{display:flex;align-items:flex-start;gap:18px;background:#e9e1fa;border-color:#d7c9f3}.security-tile svg{flex-shrink:0;margin:3px 0 0;color:var(--blue)}.security-tile h2{margin:0 0 8px;font-size:1.35rem;color:var(--blue)}.security-more{display:block;margin-top:12px;color:var(--blue);font-size:1rem}
+.coffee-tile{background:#ffdd00;border-color:#e4c600;color:#202020}.coffee-tile:hover,.coffee-tile:focus-visible{background:#f5d400;border-color:#bca200}.coffee-tile h2,.coffee-tile svg,.coffee-tile span,.coffee-tile .security-more{color:#202020}.coffee-paragraph{display:block;margin-top:12px}
+.password-tile{background:#fce8ee;border-color:#e8bdcc}.password-tile:hover,.password-tile:focus-visible{background:#f9dce6;border-color:#9b3155}.password-tile h2,.password-tile svg,.password-tile .security-more{color:#8c294b}.password-tile span{color:#49313a}
+.more-resources{margin:24px 0 0;font-size:.95rem;color:var(--muted)}
+</style>
