@@ -63,3 +63,5 @@ Proton zveřejňuje [zpracovatelskou smlouvu (DPA)](https://proton.me/legal/dpa)
 Pro výuku nevyžadujte, aby žáci sdíleli skutečná hesla nebo obsah osobních trezorů.
 
 [Oficiální návod pro uživatele organizačních účtů (anglicky)](https://proton.me/support/proton-pass-for-business-user-guide)
+
+<a class="action-link" href="/proton/">Přejít na přehled návodů</a>
