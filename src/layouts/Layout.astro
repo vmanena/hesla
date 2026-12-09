@@ -21,6 +21,7 @@ body.proton{--blue:#6244c5;--ink:#29213f;--line:#dcd3f3;--muted:#51466e;backgrou
 /* Barva odkazu odpovídá cílovému správci, nikoli aktuální stránce. */
 header .manager-link[data-manager="bitwarden"]{--manager-color:#2459a6}
 header .manager-link[data-manager="proton-pass"]{--manager-color:#6244c5}
-header .manager-link{color:var(--manager-color,var(--blue))}
+header .manager-link{display:inline-flex;align-items:center;background:var(--manager-color,var(--blue));color:#fff;padding:5px 12px;border-radius:6px;white-space:nowrap}
+header .manager-link:hover{filter:brightness(.9);text-decoration:none}
 header .manager-link:focus-visible{outline-color:var(--manager-color,var(--blue))}
 </style>
