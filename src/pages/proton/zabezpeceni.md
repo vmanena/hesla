@@ -28,3 +28,9 @@ Na jednotlivých zařízeních nastavte dostupné možnosti automatického zamyk
 ## Kódy pro jiné služby
 
 Generování ověřovacích kódů pro jiné weby uvnitř Proton Pass je odlišná funkce od zabezpečení účtu Proton. Její dostupnost závisí na tarifu. U důležitých účtů zvažte samostatný autentizátor nebo bezpečnostní klíč.
+
+## Co dál?
+
+<a class="action-link" href="/proton/prvni-kroky/">Práce s hesly →</a>
+
+<a class="action-link" href="/proton/prenos-hesel/">Přenos stávajících hesel →</a>
