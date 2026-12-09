@@ -23,4 +23,10 @@ Otevřete rozšíření a přihlaste se účtem Proton. Pokud účet nemáte, [z
 
 Na adrese [pass.proton.me](https://pass.proton.me/) můžete spravovat položky i bez instalace rozšíření. Pro automatické vyplňování na běžných webech používejte rozšíření.
 
-<a class="action-link" href="/proton/prvni-kroky/">Pokračovat k práci s hesly →</a>
+## Co dál?
+
+<a class="action-link" href="/proton/prvni-kroky/">Práce s hesly →</a>
+
+<a class="action-link" href="/proton/telefon/">Proton Pass v telefonu →</a>
+
+<a class="action-link" href="/proton/zabezpeceni/">Zabezpečení účtu →</a>
