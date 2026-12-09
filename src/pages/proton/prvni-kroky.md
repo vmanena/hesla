@@ -33,3 +33,9 @@ Přihlaste se na [pass.proton.me](https://pass.proton.me/). Použijte tlačítko
 [Oficiální návod s obrázky (anglicky)](https://proton.me/support/use-pass-web)
 
 Další doporučení najdete v části [Bezpečná hesla](/proton/bezpecna-hesla/).
+
+## Co dál?
+
+<a class="action-link" href="/proton/zabezpeceni/">Zabezpečení účtu →</a>
+
+<a class="action-link" href="/proton/prenos-hesel/">Přenos stávajících hesel →</a>
