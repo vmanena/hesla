@@ -3,18 +3,22 @@ layout: ../../layouts/Guide.astro
 title: Je to bezpečné?
 ---
 
-> Pracovní prototyp. České názvy ovládacích prvků a snímky ještě ověřujeme.
+## Jak jsou chráněna vaše hesla?
 
-## Šifrování
+Proton Pass používá koncové šifrování. Citlivé údaje položek, včetně uživatelských jmen a adres webů, jsou chráněny šifrováním. To omezuje možnost poskytovatele číst obsah trezoru.
 
-Proton Pass používá koncové šifrování položek včetně jejich citlivých metadat. Bezpečnost závisí také na ochraně účtu a zařízení.
+## Kdo kontroluje bezpečnost?
 
-## Otevřený kód a audity
+Proton zveřejňuje zdrojový kód klientských aplikací a výsledky nezávislých bezpečnostních auditů. Otevřený kód umožňuje nezávislou kontrolu, audit však nezaručuje, že aplikace neobsahuje žádné chyby.
 
-Proton zveřejňuje zdrojové kódy klientských aplikací a výsledky nezávislých auditů. Audit není zárukou nepřítomnosti chyb.
+## Co můžete udělat vy?
+
+Používejte dlouhé unikátní heslo k účtu Proton, dvoufaktorové ověřování a bezpečně uložené obnovovací údaje. Aktualizujte systém i prohlížeč a nenechávejte trezor odemčený na sdíleném zařízení. Správce hesel vás neochrání před všemi podvodnými stránkami nebo napadeným počítačem.
+
+Podrobnosti najdete v návodu [Zabezpečení účtu](/proton/zabezpeceni/).
 
 ## Zdroje
 
+- [Oficiální bezpečnostní informace Proton Pass](https://proton.me/pass/security)
 - [Otevřený kód a audit Cure53](https://proton.me/blog/pass-open-source-security-audit)
-- [Audit Recurity Labs 2026](https://proton.me/business/blog/proton-pass-audit-2026)
 - [Proton Foundation](https://proton.me/foundation)
