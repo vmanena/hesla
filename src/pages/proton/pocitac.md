@@ -3,18 +3,24 @@ layout: ../../layouts/Guide.astro
 title: Proton Pass na počítači
 ---
 
-> Pracovní prototyp. České názvy ovládacích prvků a snímky ještě ověřujeme.
+> Návod vychází z oficiální dokumentace. České názvy ovládacích prvků a vlastní snímky ještě ověřujeme.
 
 ## 1. Nainstalujte rozšíření
 
-Na [stránce ke stažení](https://proton.me/pass/download) vyberte svůj prohlížeč. Potvrďte instalaci a oprávnění potřebná pro vyplňování hesel.
+Otevřete [oficiální stránku ke stažení](https://proton.me/pass/download) a vyberte svůj prohlížeč. V jeho obchodě potvrďte instalaci. Rozšíření potřebuje přístup k webovým stránkám, aby mohlo nabízet uložení a vyplnění údajů.
 
 ## 2. Připněte rozšíření
 
-V nabídce rozšíření prohlížeče připněte Proton Pass na lištu.
+V Chrome a Edge otevřete nabídku rozšíření (ikona puzzle) a připněte Proton Pass na lištu. Ve Firefoxu použijte nabídku rozšíření a možnost připnutí na lištu. V Safari postupujte podle dokumentace níže.
 
 ## 3. Přihlaste se
 
-Otevřete rozšíření a přihlaste se účtem Proton. Pokračujte na [Práce s hesly](/proton/prvni-kroky/).
+Otevřete rozšíření a přihlaste se účtem Proton. Pokud účet nemáte, [založte si jej](/proton/zalozeni-uctu/). Na sdíleném počítači neponechávejte trezor odemčený.
 
-[Oficiální ilustrovaný návod](https://proton.me/support/pass-setup)
+[Oficiální návod s obrázky (anglicky)](https://proton.me/support/pass-setup)
+
+## Webový trezor
+
+Na adrese [pass.proton.me](https://pass.proton.me/) můžete spravovat položky i bez instalace rozšíření. Pro automatické vyplňování na běžných webech používejte rozšíření.
+
+<a class="action-link" href="/proton/prvni-kroky/">Pokračovat k práci s hesly →</a>
