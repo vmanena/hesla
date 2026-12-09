@@ -29,3 +29,7 @@ Ověřte účet, vybraný trezor, filtry a připojení k internetu. Porovnejte o
 ## Potřebuji další pomoc
 
 Využijte [oficiální podporu Proton Pass](https://proton.me/support/pass). Do žádosti nevkládejte hesla, obnovovací fráze ani export trezoru.
+
+## Co dál?
+
+<a class="action-link" href="/proton/zabezpeceni/">Zabezpečení účtu →</a>
