@@ -23,4 +23,10 @@ Přihlaste se na [pass.proton.me](https://pass.proton.me/). Pro běžnou práci 
 
 [Oficiální návod k instalaci a přihlášení (anglicky)](https://proton.me/support/pass-setup)
 
-<a class="action-link" href="/proton/pocitac/">Začněte s rozšířením →</a>
+## Co dál?
+
+Vyberte zařízení, na kterém chcete Proton Pass používat.
+
+<a class="action-link" href="/proton/pocitac/">Pokračovat na počítači →</a>
+
+<a class="action-link" href="/proton/telefon/">Pokračovat na telefonu →</a>
