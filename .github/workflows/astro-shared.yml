@@ -79,8 +79,11 @@ jobs:
           JS
       - if: github.repository == 'vmanena/prvnimobil'
         run: |
+          sudo apt-get update
+          sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 fonts-dejavu-core poppler-utils pandoc
           python3 -m venv .venv
           .venv/bin/pip install -r materialy-placene/requirements.txt
+          .venv/bin/python scripts/release_version.py
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
       - run: |
           if test -f package-lock.json; then npm ci; else npm install; fi
@@ -114,6 +117,16 @@ jobs:
           gh api "$repo/commits/$HEAD/status" | jq -e '.total_count==0 or .state=="success"'
           gh api "$repo/pulls/$PR/reviews?per_page=100" | jq -e 'length<100 and all(.[]; .state!="CHANGES_REQUESTED")'
           gh api -X PUT "$repo/pulls/$PR/merge" -f sha="$HEAD" -f merge_method=merge | jq -e .merged
+  verify:
+    needs: merge
+    runs-on: ubuntu-latest
+    permissions: {actions: write, contents: read}
+    steps:
+      - if: github.repository == 'vmanena/prvnimobil'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/web.yml/dispatches" -f ref=main
       - env:
           URL: ${{ inputs.url }}
         run: |
