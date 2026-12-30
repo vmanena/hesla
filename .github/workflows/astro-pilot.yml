@@ -1,0 +1,21 @@
+name: Astro pilot
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ['package.json', 'package-lock.json']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run build
+      - run: test -s dist/index.html
